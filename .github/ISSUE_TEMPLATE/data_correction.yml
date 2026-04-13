@@ -1,0 +1,57 @@
+name: Data correction
+description: An ability, reaction, or trait has wrong or missing information
+labels: [data]
+body:
+  - type: markdown
+    attributes:
+      value: Please verify the correction against the official warband tome or a current FAQ/errata before submitting.
+
+  - type: input
+    id: entry
+    attributes:
+      label: Entry name
+      placeholder: e.g. Spawn of Sotek
+    validations:
+      required: true
+
+  - type: input
+    id: warband
+    attributes:
+      label: Warband
+      placeholder: e.g. Seraphon
+    validations:
+      required: true
+
+  - type: dropdown
+    id: correction_type
+    attributes:
+      label: Type of error
+      options:
+        - Wrong rules text
+        - Typo or formatting
+        - Missing entry
+        - Wrong mechanic category
+        - Wrong / missing Similar To reference
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: current
+    attributes:
+      label: Current (incorrect) value
+    validations:
+      required: true
+
+  - type: textarea
+    id: correct
+    attributes:
+      label: Correct value
+    validations:
+      required: true
+
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      placeholder: e.g. Seraphon Warband Tome 2024, p. 42
