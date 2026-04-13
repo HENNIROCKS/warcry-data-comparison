@@ -1,0 +1,91 @@
+/* ── Fonts ──────────────────────────────────────────────────────────────── */
+
+/*
+ * Germania One — SIL Open Font License 1.1
+ * Copyright 2012 The Germania One Project Authors
+ */
+@font-face {
+  font-family: 'Germania One';
+  src: url('/warcry-data-comparison/fonts/GermaniaOne-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+/*
+ * Alegreya — SIL Open Font License 1.1
+ * Copyright 2011 The Alegreya Project Authors
+ */
+@font-face {
+  font-family: 'Alegreya';
+  src: url('/warcry-data-comparison/fonts/Alegreya-Regular.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Alegreya';
+  src: url('/warcry-data-comparison/fonts/Alegreya-Italic.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: italic;
+}
+
+/* ── Theme variables ────────────────────────────────────────────────────── */
+
+:root {
+  /* Dark (default) */
+  --bg:        #1c1c1e;
+  --surface:   #27272a;
+  --surface-2: #3f3f46;
+  --border:    #3f3f46;
+  --hover:     #52525b;
+  --detail-bg: #232326;
+  --text:      #e4e4e7;
+  --text-muted:#a1a1aa;
+  --accent:    #991b1b;
+  --accent-hi: #fca5a5;
+}
+
+[data-theme="light"] {
+  --bg:        #d8d0c5;
+  --surface:   #ede8e2;
+  --surface-2: #c8c0b5;
+  --border:    #c4bdb1;
+  --hover:     #ddd8d0;
+  --detail-bg: #e6e0d8;
+  --text:      #2e2620;
+  --text-muted:#6a5e52;
+  --accent:    #7f1d1d;
+  --accent-hi: #991b1b;
+}
+
+/* ── Reset & base ───────────────────────────────────────────────────────── */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: var(--bg);
+  color: var(--text);
+}
+
+#app {
+  height: 100%;
+}
+
+body {
+  font-family: 'Alegreya', Georgia, serif;
+  font-size: 15px;
+  line-height: 1.5;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+select, input, button {
+  font-family: inherit;
+  font-size: inherit;
+}
