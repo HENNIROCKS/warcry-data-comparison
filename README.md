@@ -1,4 +1,4 @@
-# Warcry Abilities & Reactions
+# Warcry Abilities & Traits Reference
 
 A fast, filterable reference tool for comparing abilities, reactions, traits, and artefacts across all Warcry warbands.
 
