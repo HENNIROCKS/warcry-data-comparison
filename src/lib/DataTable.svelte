@@ -1,8 +1,11 @@
 <script>
   export let rows = []
   export let onShowSimilar = null
+  export let pinnedKeys = new Set()
+  export let onTogglePin = null
+  export let gapKeys = new Set()
 
-  let expandedIndex = null
+  let expandedKey = null
   let sortKey = 'Name'
   let sortDir = 1   // 1 = asc, -1 = desc
 
@@ -29,9 +32,14 @@
     return TYPE_COLORS[type] || '#555'
   }
 
+  function rowKey(row) {
+    return row['Grand Alliance'] + '|' + row['Warband'] + '|' + row['Type'] + '|' + row['Name']
+  }
+
   function sort(key) {
     if (sortKey === key) sortDir = -sortDir
     else { sortKey = key; sortDir = 1 }
+    expandedKey = null
   }
 
   $: sorted = [...rows].sort((a, b) => {
@@ -39,8 +47,35 @@
     return av < bv ? -sortDir : av > bv ? sortDir : 0
   })
 
-  function toggle(i) {
-    expandedIndex = expandedIndex === i ? null : i
+  $: displayItems = buildDisplay(sorted, sortKey)
+
+  function buildDisplay(rows, key) {
+    if (key !== 'Mechanic') {
+      return rows.map(r => ({ kind: 'row', row: r, groupIndex: 0 }))
+    }
+    const items = []
+    let lastMechanic = null
+    let groupIndex = 0
+    // Two-pass: first count per mechanic, then build items
+    const counts = {}
+    for (const r of rows) {
+      const m = r.Mechanic || '—'
+      counts[m] = (counts[m] || 0) + 1
+    }
+    for (const r of rows) {
+      const m = r.Mechanic || '—'
+      if (m !== lastMechanic) {
+        if (lastMechanic !== null) groupIndex++
+        items.push({ kind: 'header', mechanic: m, count: counts[m], groupIndex })
+        lastMechanic = m
+      }
+      items.push({ kind: 'row', row: r, groupIndex })
+    }
+    return items
+  }
+
+  function toggle(key) {
+    expandedKey = expandedKey === key ? null : key
   }
 </script>
 
@@ -51,6 +86,7 @@
     <table>
       <thead>
         <tr>
+          {#if onTogglePin}<th class="pin-col"></th>{/if}
           {#each COLS as col}
             <th
               style="width:{col.width}"
@@ -64,57 +100,83 @@
         </tr>
       </thead>
       <tbody>
-        {#each sorted as row, i (row['Grand Alliance'] + row['Warband'] + row['Type'] + row['Name'])}
-          <tr
-            class="data-row {expandedIndex === i ? 'expanded' : ''}"
-            on:click={() => toggle(i)}
-          >
-            {#each COLS as col}
-              <td data-label={col.label}>
-                {#if col.key === 'Type'}
-                  <span class="type-badge" style="background:{color(row.Type)}">{row.Type}</span>
-                {:else if col.key === 'Mechanic'}
-                  <span class="mechanic-tag">{row.Mechanic || '—'}</span>
-                {:else if col.key === 'Name'}
-                  {row.Name || '—'}{#if row['Similar To']}<span class="similar-mark" title="Has similar abilities">≈</span>{/if}
-                {:else}
-                  {row[col.key] || '—'}
-                {/if}
-              </td>
-            {/each}
-          </tr>
-          {#if expandedIndex === i}
-            <tr class="detail-row">
+        {#each displayItems as item (item.kind === 'header' ? 'h:' + item.mechanic : rowKey(item.row))}
+          {#if item.kind === 'header'}
+            <tr class="mechanic-group-header">
               <td colspan={COLS.length}>
-                <div class="detail-content">
-                  <div class="detail-desc">
-                    <strong>Description</strong>
-                    <p>{row.Description}</p>
-                  </div>
-                  {#if row['Similar To']}
-                    <div class="detail-similar">
-                      <strong>Similar to</strong>
-                      <ul>
-                        {#each row['Similar To'].split('; ') as s}
-                          <li>{s}</li>
-                        {/each}
-                      </ul>
-                      {#if onShowSimilar}
-                        <button
-                          class="show-similar-btn"
-                          on:click|stopPropagation={() => onShowSimilar(row)}
-                        >Show all similar →</button>
-                      {/if}
-                    </div>
-                  {/if}
-                  {#if row.Runemarks}
-                    <div class="detail-runes">
-                      <strong>Runemarks</strong> {row.Runemarks}
-                    </div>
-                  {/if}
-                </div>
+                <span class="group-mechanic">{item.mechanic}</span>
+                <span class="group-count">{item.count}</span>
               </td>
             </tr>
+          {:else}
+            {@const rk = rowKey(item.row)}
+            {@const row = item.row}
+            <tr
+              class="data-row {expandedKey === rk ? 'expanded' : ''} {item.groupIndex % 2 === 1 ? 'band' : ''}"
+              on:click={() => toggle(rk)}
+            >
+              {#if onTogglePin}
+                <td class="pin-col" on:click|stopPropagation={() => onTogglePin(row)}>
+                  <button
+                    class="pin-btn {pinnedKeys.has(rk) ? 'pinned' : ''}"
+                    title={pinnedKeys.has(rk) ? 'Remove from comparison' : 'Add to comparison'}
+                  >{pinnedKeys.has(rk) ? '⊗' : '⊕'}</button>
+                </td>
+              {/if}
+              {#each COLS as col}
+                <td data-label={col.label}>
+                  {#if col.key === 'Type'}
+                    <span class="type-badge" style="background:{color(row.Type)}">{row.Type}</span>
+                  {:else if col.key === 'Mechanic'}
+                    <span class="mechanic-tag">{row.Mechanic || '—'}</span>
+                  {:else if col.key === 'Name'}
+                    <span class="name-cell">
+                      <span class="name-text">
+                      {row.Name || '—'}{#if row['Similar To']}<span class="similar-mark" title="Has similar abilities">≈</span>{:else if gapKeys.has(rk)}<span class="gap-mark" title="Possibly undocumented duplicate (same mechanic + cost exists elsewhere)">?</span>{/if}
+                    </span>
+                      {#if row.Description}
+                        <span class="desc-preview">{row.Description}</span>
+                      {/if}
+                    </span>
+                  {:else}
+                    {row[col.key] || '—'}
+                  {/if}
+                </td>
+              {/each}
+            </tr>
+            {#if expandedKey === rk}
+              <tr class="detail-row">
+                <td colspan={COLS.length}>
+                  <div class="detail-content">
+                    <div class="detail-desc">
+                      <strong>Description</strong>
+                      <p>{row.Description}</p>
+                    </div>
+                    {#if row['Similar To']}
+                      <div class="detail-similar">
+                        <strong>Similar to</strong>
+                        <ul>
+                          {#each row['Similar To'].split('; ') as s}
+                            <li>{s}</li>
+                          {/each}
+                        </ul>
+                        {#if onShowSimilar}
+                          <button
+                            class="show-similar-btn"
+                            on:click|stopPropagation={() => onShowSimilar(row)}
+                          >Show all similar →</button>
+                        {/if}
+                      </div>
+                    {/if}
+                    {#if row.Runemarks}
+                      <div class="detail-runes">
+                        <strong>Runemarks</strong> {row.Runemarks}
+                      </div>
+                    {/if}
+                  </div>
+                </td>
+              </tr>
+            {/if}
           {/if}
         {/each}
 
@@ -136,7 +198,7 @@
 
   .result-count {
     padding: 0.5rem 1rem;
-    font-size: 0.8rem;
+    font-size: 0.875rem;
     color: var(--text-muted);
     border-bottom: 1px solid var(--border);
     flex-shrink: 0;
@@ -150,7 +212,7 @@
   table {
     width: 100%;
     border-collapse: collapse;
-    font-size: 0.875rem;
+    font-size: 0.9rem;
   }
 
   thead {
@@ -163,7 +225,7 @@
   th {
     padding: 0.6rem 0.75rem;
     text-align: left;
-    font-size: 0.72rem;
+    font-size: 0.75rem;
     font-weight: 700;
     letter-spacing: 0.06em;
     text-transform: uppercase;
@@ -183,7 +245,7 @@
   }
 
   td {
-    padding: 0.55rem 0.75rem;
+    padding: 0.6rem 0.75rem;
     border-bottom: 1px solid var(--border);
     vertical-align: middle;
     color: var(--text);
@@ -196,21 +258,67 @@
 
   .data-row:hover { background: var(--hover); }
   .data-row.expanded { background: var(--hover); }
+  .data-row.band { background: var(--surface); }
+  .data-row.band:hover,
+  .data-row.band.expanded { background: var(--hover); }
+
+  /* Mechanic group headers */
+  .mechanic-group-header td {
+    padding: 0.3rem 0.75rem;
+    background: var(--surface-2);
+    border-bottom: 1px solid var(--border);
+    border-top: 2px solid var(--border);
+  }
+
+  .group-mechanic {
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    color: var(--accent-hi);
+  }
+
+  .group-count {
+    margin-left: 0.6em;
+    font-size: 0.75rem;
+    color: var(--text-muted);
+  }
+
+  .pin-col {
+    width: 28px;
+    min-width: 28px;
+    padding: 0 0 0 0.5rem;
+    text-align: center;
+  }
+
+  .pin-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+    line-height: 1;
+    color: var(--border);
+    padding: 0;
+    transition: color 0.15s;
+  }
+
+  .data-row:hover .pin-btn { color: var(--text-muted); }
+  .pin-btn.pinned { color: var(--accent-hi); }
+  .pin-btn.pinned:hover { color: var(--accent); }
 
   .type-badge {
     display: inline-block;
     padding: 0.15rem 0.55rem;
     border-radius: 99px;
-    font-size: 0.72rem;
+    font-size: 0.75rem;
     font-weight: 600;
     color: #fff;
     white-space: nowrap;
   }
 
   .mechanic-tag {
-    font-size: 0.78rem;
+    font-size: 0.875rem;
     color: var(--text-muted);
-    font-style: italic;
   }
 
   /* Detail row */
@@ -225,7 +333,7 @@
     gap: 1rem;
     padding: 1rem 1.25rem;
     background: var(--detail-bg);
-    font-size: 0.85rem;
+    font-size: 0.9rem;
   }
 
   .detail-desc p {
@@ -250,8 +358,8 @@
     background: transparent;
     border: 1px solid var(--accent);
     border-radius: 6px;
-    color: var(--accent);
-    font-size: 0.78rem;
+    color: var(--accent-hi);
+    font-size: 0.82rem;
     cursor: pointer;
     transition: background 0.15s, color 0.15s;
   }
@@ -259,6 +367,27 @@
   .show-similar-btn:hover {
     background: var(--accent);
     color: #fff;
+  }
+
+  .name-cell {
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+  }
+
+  .name-text {
+    white-space: nowrap;
+  }
+
+  .desc-preview {
+    font-size: 0.82rem;
+    color: var(--text-muted);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 36ch;
+    font-style: italic;
+    line-height: 1.3;
   }
 
   .similar-mark {
@@ -270,17 +399,27 @@
     cursor: default;
   }
 
+  .gap-mark {
+    margin-left: 0.35em;
+    color: var(--text-muted);
+    font-size: 0.85rem;
+    font-style: normal;
+    font-weight: 700;
+    vertical-align: middle;
+    cursor: default;
+  }
+
   .detail-runes {
     grid-column: 1 / -1;
     color: var(--text-muted);
-    font-size: 0.8rem;
+    font-size: 0.875rem;
   }
 
   .detail-content strong {
-    font-size: 0.7rem;
+    font-size: 0.72rem;
     text-transform: uppercase;
     letter-spacing: 0.07em;
-    color: var(--accent);
+    color: var(--accent-hi);
   }
 
   .empty {
