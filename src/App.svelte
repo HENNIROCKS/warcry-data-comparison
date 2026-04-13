@@ -2,12 +2,49 @@
   import { onMount } from 'svelte'
   import FilterBar from './lib/FilterBar.svelte'
   import DataTable from './lib/DataTable.svelte'
+  import ComparePanel from './lib/ComparePanel.svelte'
 
   let allRows = []
   let filters = {}
   let loading = true
   let error = null
   let dark = true
+  let pinnedRows = []
+  let clusterLabel = ''
+
+  function rowKey(row) {
+    return row['Grand Alliance'] + '|' + row['Warband'] + '|' + row['Type'] + '|' + row['Name']
+  }
+
+  function togglePin(row) {
+    const key = rowKey(row)
+    const idx = pinnedRows.findIndex(r => rowKey(r) === key)
+    if (idx >= 0) {
+      pinnedRows = pinnedRows.filter((_, i) => i !== idx)
+    } else if (pinnedRows.length < 2) {
+      pinnedRows = [...pinnedRows, row]
+    }
+  }
+
+  $: pinnedKeys = new Set(pinnedRows.map(rowKey))
+
+  $: gapKeys = computeGaps(allRows)
+
+  function computeGaps(rows) {
+    const comboCounts = {}
+    for (const r of rows) {
+      if (!r.Mechanic || !r.Cost) continue
+      const k = r.Mechanic + '|' + r.Cost
+      comboCounts[k] = (comboCounts[k] || 0) + 1
+    }
+    const gaps = new Set()
+    for (const r of rows) {
+      if (r['Similar To']) continue
+      if (!r.Mechanic || !r.Cost) continue
+      if (comboCounts[r.Mechanic + '|' + r.Cost] > 1) gaps.add(rowKey(r))
+    }
+    return gaps
+  }
 
   onMount(async () => {
     // Sync theme state from what the inline script already set
@@ -31,9 +68,9 @@
     localStorage.setItem('theme', val)
   }
 
-  $: filteredRows = applyFilters(allRows, filters)
+  $: filteredRows = applyFilters(allRows, filters, gapKeys)
 
-  function applyFilters(rows, f) {
+  function applyFilters(rows, f, gaps) {
     return rows.filter(r => {
       if (f.similarCluster) {
         return f.similarCluster.includes(r.Name)
@@ -50,6 +87,9 @@
       if (f['Grand Alliance'] && r['Grand Alliance'] !== f['Grand Alliance']) return false
       if (f.Warband && r.Warband !== f.Warband) return false
       if (f.Mechanic && r.Mechanic !== f.Mechanic) return false
+      if (f.costs?.length > 0 && !f.costs.includes(r.Cost)) return false
+      if (f.hasSimilar && !r['Similar To']) return false
+      if (f.gapsOnly && !gaps.has(rowKey(r))) return false
       if (f.types && f.types.length > 0 && !f.types.includes(r.Type)) return false
       return true
     })
@@ -63,17 +103,19 @@
         if (name) names.push(name)
       })
     }
-    filters = { similarCluster: names, _clusterLabel: row.Name }
+    clusterLabel = row.Name
+    filters = { similarCluster: names }
   }
 
   function resetFilters() {
+    clusterLabel = ''
     filters = {}
   }
 </script>
 
 <div class="app-shell">
   <header class="app-header">
-    <span class="app-title">Warcry Abilities &amp; Reactions</span>
+    <span class="app-title">Warcry Abilities &amp; Traits Reference</span>
     <span class="subtitle">Compare abilities across warbands</span>
     <button class="theme-toggle" on:click={toggleTheme} title="Toggle theme">
       {dark ? '☀' : '☾'}
@@ -86,9 +128,12 @@
     {:else if error}
       <div class="state-msg error">Failed to load: {error}</div>
     {:else}
-      <FilterBar {allRows} bind:filters onReset={resetFilters} />
+      <FilterBar {allRows} bind:filters {clusterLabel} onReset={resetFilters} />
       <main class="main-content">
-        <DataTable rows={filteredRows} onShowSimilar={showSimilar} />
+        {#if pinnedRows.length > 0}
+          <ComparePanel rows={pinnedRows} onRemove={togglePin} />
+        {/if}
+        <DataTable rows={filteredRows} onShowSimilar={showSimilar} {pinnedKeys} onTogglePin={togglePin} {gapKeys} />
       </main>
     {/if}
   </div>
