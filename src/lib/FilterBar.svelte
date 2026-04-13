@@ -1,6 +1,7 @@
 <script>
   export let allRows = []
   export let filters = {}
+  export let clusterLabel = ''
   export let onReset
 
   $: grandAlliances = ['', ...unique(allRows, 'Grand Alliance')]
@@ -13,22 +14,22 @@
   $: types = unique(allRows, 'Type')
   $: mechanics = ['', ...unique(allRows, 'Mechanic').filter(m => m && m !== 'no effect')]
 
+  const COSTS = ['[Double]', '[Triple]', '[Quad]']
+
   function unique(rows, key) {
     return [...new Set(rows.map(r => r[key]).filter(Boolean))].sort()
   }
 
-  function toggle(type) {
+  function toggleType(type) {
     const sel = new Set(filters.types || [])
     sel.has(type) ? sel.delete(type) : sel.add(type)
     filters = { ...filters, types: [...sel] }
   }
 
-  function allSelected() {
-    return !filters.types || filters.types.length === 0 || filters.types.length === types.length
-  }
-
-  function toggleAll() {
-    filters = { ...filters, types: [] }
+  function toggleCost(cost) {
+    const sel = new Set(filters.costs || [])
+    sel.has(cost) ? sel.delete(cost) : sel.add(cost)
+    filters = { ...filters, costs: [...sel] }
   }
 </script>
 
@@ -36,7 +37,7 @@
   <div class="filter-group">
     <label class="filter-label">Search</label>
     <input
-      class="search-input"
+      class="text-input"
       type="search"
       placeholder="Name or description…"
       value={filters.search || ''}
@@ -81,17 +82,55 @@
   </div>
 
   <div class="filter-group">
+    <label class="filter-label">Duplicates</label>
+    <div class="check-list">
+      <label class="check-item" class:checked={filters.hasSimilar} title="Show only entries that have documented similar abilities in other warbands">
+        <input
+          type="checkbox"
+          checked={filters.hasSimilar || false}
+          on:change={() => filters = { ...filters, hasSimilar: !filters.hasSimilar, gapsOnly: false }}
+        />
+        <span>≈ Has similar</span>
+      </label>
+      <label class="check-item" class:checked={filters.gapsOnly} title="Show entries that share mechanic and cost with others but have no documented similarities yet — potential undocumented duplicates">
+        <input
+          type="checkbox"
+          checked={filters.gapsOnly || false}
+          on:change={() => filters = { ...filters, gapsOnly: !filters.gapsOnly, hasSimilar: false }}
+        />
+        <span>? Gaps only</span>
+      </label>
+    </div>
+  </div>
+
+  <div class="filter-group">
+    <label class="filter-label">Cost</label>
+    <div class="check-list">
+      {#each COSTS as cost}
+        <label class="check-item" class:checked={(filters.costs || []).includes(cost)}>
+          <input
+            type="checkbox"
+            checked={(filters.costs || []).includes(cost)}
+            on:change={() => toggleCost(cost)}
+          />
+          <span>{cost}</span>
+        </label>
+      {/each}
+    </div>
+  </div>
+
+  <div class="filter-group">
     <label class="filter-label">Type</label>
-    <div class="type-chips">
-      <button
-        class="chip {allSelected() ? 'active' : ''}"
-        on:click={toggleAll}
-      >All</button>
+    <div class="check-list">
       {#each types as type}
-        <button
-          class="chip {(filters.types || []).includes(type) ? 'active' : ''}"
-          on:click={() => toggle(type)}
-        >{type}</button>
+        <label class="check-item" class:checked={(filters.types || []).includes(type)}>
+          <input
+            type="checkbox"
+            checked={(filters.types || []).includes(type)}
+            on:change={() => toggleType(type)}
+          />
+          <span>{type}</span>
+        </label>
       {/each}
     </div>
   </div>
@@ -99,11 +138,20 @@
   {#if filters.similarCluster}
     <div class="filter-group">
       <label class="filter-label">Showing cluster</label>
-      <button class="cluster-tag" on:click={() => filters = {}}>
-        {filters._clusterLabel} <span class="dismiss">×</span>
+      <button class="cluster-btn" on:click={() => filters = {}}>
+        {clusterLabel} <span class="dismiss">×</span>
       </button>
     </div>
   {/if}
+
+  <details class="help">
+    <summary>How to use</summary>
+    <div class="help-body">
+      <p><strong>≈</strong> on a row means similar abilities in other warbands are documented. Expand the row to see them, or click <em>Show all similar</em> to filter to that cluster.</p>
+      <p><strong>?</strong> means this entry shares mechanic and cost with others but has no documented similarities yet — a potential duplicate to investigate.</p>
+      <p>Use <strong>⊕</strong> to pin up to two rows for side-by-side description comparison.</p>
+    </div>
+  </details>
 
   <button class="reset-btn" on:click={onReset}>Reset filters</button>
 </aside>
@@ -112,12 +160,12 @@
   .filter-bar {
     display: flex;
     flex-direction: column;
-    gap: 1.25rem;
-    padding: 1.25rem;
+    gap: 1.75rem;
+    padding: 1.5rem;
     background: var(--surface);
     border-right: 1px solid var(--border);
-    min-width: 220px;
-    width: 220px;
+    min-width: 240px;
+    width: 240px;
     overflow-y: auto;
   }
 
@@ -128,10 +176,10 @@
     letter-spacing: 0.08em;
     text-transform: uppercase;
     color: var(--text-muted);
-    margin-bottom: 0.4rem;
+    margin-bottom: 0.6rem;
   }
 
-  .search-input,
+  .text-input,
   select {
     width: 100%;
     padding: 0.45rem 0.6rem;
@@ -140,84 +188,134 @@
     background: var(--bg);
     color: var(--text);
     font-size: 0.875rem;
-    box-sizing: border-box;
   }
 
-  .search-input:focus,
+  .text-input:focus,
   select:focus {
     outline: 2px solid var(--accent);
     outline-offset: -1px;
   }
 
-  .type-chips {
+  .check-list {
     display: flex;
-    flex-wrap: wrap;
-    gap: 0.35rem;
+    flex-direction: column;
+    gap: 0.5rem;
   }
 
-  .chip {
-    padding: 0.25rem 0.6rem;
-    border-radius: 99px;
-    border: 1px solid var(--border);
-    background: var(--bg);
+  .check-item {
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+    padding: 0.1rem 0;
     color: var(--text-muted);
-    font-size: 0.75rem;
+    font-size: 0.875rem;
     cursor: pointer;
-    transition: background 0.15s, color 0.15s, border-color 0.15s;
-    white-space: nowrap;
+    transition: color 0.15s;
+    user-select: none;
   }
 
-  .chip.active {
-    background: var(--accent);
-    border-color: var(--accent);
-    color: #fff;
+  .check-item:hover {
+    color: var(--text);
   }
 
-  .chip:hover:not(.active) {
-    border-color: var(--accent);
-    color: var(--accent);
+  .check-item.checked {
+    color: var(--text);
   }
 
-  .reset-btn {
-    margin-top: auto;
-    padding: 0.5rem;
-    background: transparent;
-    border: 1px solid var(--border);
-    border-radius: 6px;
-    color: var(--text-muted);
-    font-size: 0.8rem;
+  .check-item input[type="checkbox"] {
+    accent-color: var(--accent);
+    width: 14px;
+    height: 14px;
+    margin: 0;
     cursor: pointer;
-    transition: border-color 0.15s, color 0.15s;
+    flex-shrink: 0;
   }
 
-  .reset-btn:hover {
-    border-color: var(--accent);
-    color: var(--accent);
-  }
-
-  .cluster-tag {
+  .cluster-btn {
     display: flex;
     align-items: center;
     justify-content: space-between;
     width: 100%;
     padding: 0.4rem 0.6rem;
-    background: var(--accent);
-    border: none;
+    background: var(--bg);
+    border: 1px solid var(--accent);
     border-radius: 6px;
-    color: #fff;
-    font-size: 0.8rem;
+    color: var(--accent-hi);
+    font-size: 0.875rem;
     cursor: pointer;
-    text-align: left;
     gap: 0.5rem;
+    transition: background 0.15s;
   }
 
-  .cluster-tag:hover {
-    opacity: 0.85;
+  .cluster-btn:hover {
+    background: var(--surface-2);
   }
 
   .dismiss {
     font-size: 1rem;
     line-height: 1;
     opacity: 0.8;
+  }
+
+  .help {
+    margin-top: auto;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 0 0.6rem;
+  }
+
+  .help summary {
+    padding: 0.45rem 0;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--text-muted);
+    cursor: pointer;
+    user-select: none;
+    list-style: none;
+  }
+
+  .help summary::before {
+    content: '▸ ';
+    font-size: 0.65rem;
+  }
+
+  .help[open] summary::before {
+    content: '▾ ';
+  }
+
+  .help-body {
+    padding: 0 0 0.6rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .help-body p {
+    margin: 0;
+    font-size: 0.82rem;
+    line-height: 1.5;
+    color: var(--text-muted);
+  }
+
+  .help-body strong {
+    color: var(--accent-hi);
+  }
+
+  .reset-btn {
+    padding: 0.5rem 0.6rem;
+    background: transparent;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    color: var(--text-muted);
+    font-size: 0.875rem;
+    cursor: pointer;
+    transition: border-color 0.15s, color 0.15s;
+  }
+
+  .reset-btn:hover {
+    border-color: var(--accent);
+    color: var(--text);
   }
 </style>
