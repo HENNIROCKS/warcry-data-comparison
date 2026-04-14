@@ -309,7 +309,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Stormcast Eternals Questor Soulsworn",
+    "Warband": "Stormcast Eternals: Questor Soulsworn",
     "Type": "Reaction",
     "Name": "Swift Retribution",
     "Cost": "",
@@ -320,7 +320,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Stormcast Eternals Questor Soulsworn",
+    "Warband": "Stormcast Eternals: Questor Soulsworn",
     "Type": "Ability",
     "Name": "Thundering Strides",
     "Cost": "[Double]",
@@ -331,7 +331,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Stormcast Eternals Questor Soulsworn",
+    "Warband": "Stormcast Eternals: Questor Soulsworn",
     "Type": "Ability",
     "Name": "With the Force of a Thunderbolt",
     "Cost": "[Double]",
@@ -342,7 +342,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Stormcast Eternals Questor Soulsworn",
+    "Warband": "Stormcast Eternals: Questor Soulsworn",
     "Type": "Ability",
     "Name": "You Won't Even Slow Me Down",
     "Cost": "[Double]",
@@ -353,7 +353,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Stormcast Eternals Questor Soulsworn",
+    "Warband": "Stormcast Eternals: Questor Soulsworn",
     "Type": "Ability",
     "Name": "Searing Light",
     "Cost": "[Triple]",
@@ -364,7 +364,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Stormcast Eternals Questor Soulsworn",
+    "Warband": "Stormcast Eternals: Questor Soulsworn",
     "Type": "Ability",
     "Name": "Face Me, Cowards!",
     "Cost": "[Triple]",
@@ -375,7 +375,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Stormcast Eternals Questor Soulsworn",
+    "Warband": "Stormcast Eternals: Questor Soulsworn",
     "Type": "Ability",
     "Name": "Translocation",
     "Cost": "[Quad]",
@@ -386,7 +386,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Wildercorps Hunters",
+    "Warband": "Cities of Sigmar: Wildercorps Hunters",
     "Type": "Reaction",
     "Name": "Smart Step Backwards",
     "Cost": "",
@@ -397,7 +397,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Wildercorps Hunters",
+    "Warband": "Cities of Sigmar: Wildercorps Hunters",
     "Type": "Ability",
     "Name": "Death Grip",
     "Cost": "[Double]",
@@ -408,7 +408,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Wildercorps Hunters",
+    "Warband": "Cities of Sigmar: Wildercorps Hunters",
     "Type": "Ability",
     "Name": "Hunting Pack",
     "Cost": "[Double]",
@@ -419,7 +419,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Wildercorps Hunters",
+    "Warband": "Cities of Sigmar: Wildercorps Hunters",
     "Type": "Ability",
     "Name": "Hunter's Eye",
     "Cost": "[Double]",
@@ -430,7 +430,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Wildercorps Hunters",
+    "Warband": "Cities of Sigmar: Wildercorps Hunters",
     "Type": "Ability",
     "Name": "Trailblazer's Might",
     "Cost": "[Triple]",
@@ -441,7 +441,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Wildercorps Hunters",
+    "Warband": "Cities of Sigmar: Wildercorps Hunters",
     "Type": "Ability",
     "Name": "Kill!",
     "Cost": "[Triple]",
@@ -452,7 +452,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Wildercorps Hunters",
+    "Warband": "Cities of Sigmar: Wildercorps Hunters",
     "Type": "Ability",
     "Name": "Regroup!",
     "Cost": "[Quad]",
@@ -463,7 +463,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Stormcast Eternals Vanguard Auxiliary Chamber",
+    "Warband": "Stormcast Eternals: Vanguard Auxiliary Chamber",
     "Type": "Reaction",
     "Name": "Thunderous Departure",
     "Cost": "",
@@ -474,7 +474,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Stormcast Eternals Vanguard Auxiliary Chamber",
+    "Warband": "Stormcast Eternals: Vanguard Auxiliary Chamber",
     "Type": "Reaction",
     "Name": "Warning Cry",
     "Cost": "",
@@ -485,7 +485,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Stormcast Eternals Vanguard Auxiliary Chamber",
+    "Warband": "Stormcast Eternals: Vanguard Auxiliary Chamber",
     "Type": "Ability",
     "Name": "Tireless Hunters",
     "Cost": "[Double]",
@@ -496,7 +496,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Stormcast Eternals Vanguard Auxiliary Chamber",
+    "Warband": "Stormcast Eternals: Vanguard Auxiliary Chamber",
     "Type": "Ability",
     "Name": "Ride the Winds Aetheric",
     "Cost": "[Double]",
@@ -507,7 +507,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Stormcast Eternals Vanguard Auxiliary Chamber",
+    "Warband": "Stormcast Eternals: Vanguard Auxiliary Chamber",
     "Type": "Ability",
     "Name": "Rapid Fire",
     "Cost": "[Triple]",
@@ -518,7 +518,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Stormcast Eternals Vanguard Auxiliary Chamber",
+    "Warband": "Stormcast Eternals: Vanguard Auxiliary Chamber",
     "Type": "Ability",
     "Name": "Darting Attack",
     "Cost": "[Triple]",
@@ -529,7 +529,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Stormcast Eternals Vanguard Auxiliary Chamber",
+    "Warband": "Stormcast Eternals: Vanguard Auxiliary Chamber",
     "Type": "Ability",
     "Name": "Aimed Strike",
     "Cost": "[Quad]",
@@ -540,7 +540,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Stormcast Eternals Thunderstrike Stormcasts",
+    "Warband": "Stormcast Eternals: Thunderstrike Chamber",
     "Type": "Ability",
     "Name": "Blaze of Glory",
     "Cost": "[Double]",
@@ -551,7 +551,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Stormcast Eternals Thunderstrike Stormcasts",
+    "Warband": "Stormcast Eternals: Thunderstrike Chamber",
     "Type": "Ability",
     "Name": "Soul-forged Guardians",
     "Cost": "[Double]",
@@ -562,7 +562,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Stormcast Eternals Thunderstrike Stormcasts",
+    "Warband": "Stormcast Eternals: Thunderstrike Chamber",
     "Type": "Ability",
     "Name": "Ordained Quest",
     "Cost": "[Double]",
@@ -573,7 +573,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Stormcast Eternals Thunderstrike Stormcasts",
+    "Warband": "Stormcast Eternals: Thunderstrike Chamber",
     "Type": "Ability",
     "Name": "Lay Low the Tyrants",
     "Cost": "[Double]",
@@ -584,7 +584,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Stormcast Eternals Thunderstrike Stormcasts",
+    "Warband": "Stormcast Eternals: Thunderstrike Chamber",
     "Type": "Ability",
     "Name": "Guiding Lightning",
     "Cost": "[Triple]",
@@ -595,7 +595,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Stormcast Eternals Thunderstrike Stormcasts",
+    "Warband": "Stormcast Eternals: Thunderstrike Chamber",
     "Type": "Ability",
     "Name": "Darting Attack",
     "Cost": "[Triple]",
@@ -606,7 +606,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Stormcast Eternals Thunderstrike Stormcasts",
+    "Warband": "Stormcast Eternals: Thunderstrike Chamber",
     "Type": "Ability",
     "Name": "Vanquish the Horde",
     "Cost": "[Triple]",
@@ -617,7 +617,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Stormcast Eternals Thunderstrike Stormcasts",
+    "Warband": "Stormcast Eternals: Thunderstrike Chamber",
     "Type": "Ability",
     "Name": "Ride for Vengeance",
     "Cost": "[Triple]",
@@ -628,7 +628,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Stormcast Eternals Thunderstrike Stormcasts",
+    "Warband": "Stormcast Eternals: Thunderstrike Chamber",
     "Type": "Ability",
     "Name": "Force of a Falling Star",
     "Cost": "[Quad]",
@@ -793,7 +793,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "twistweald",
+    "Warband": "Sylvaneth: Twistweald",
     "Type": "Ability",
     "Name": "Flesh-piercing Talons",
     "Cost": "[Double]",
@@ -804,7 +804,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "twistweald",
+    "Warband": "Sylvaneth: Twistweald",
     "Type": "Ability",
     "Name": "Voracious Swarm",
     "Cost": "[Double]",
@@ -815,7 +815,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "twistweald",
+    "Warband": "Sylvaneth: Twistweald",
     "Type": "Ability",
     "Name": "Eruption of Thorns",
     "Cost": "[Double]",
@@ -826,7 +826,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "twistweald",
+    "Warband": "Sylvaneth: Twistweald",
     "Type": "Ability",
     "Name": "Thorned Grasp",
     "Cost": "[Triple]",
@@ -837,7 +837,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "twistweald",
+    "Warband": "Sylvaneth: Twistweald",
     "Type": "Ability",
     "Name": "Devour Infection",
     "Cost": "[Triple]",
@@ -848,7 +848,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "twistweald",
+    "Warband": "Sylvaneth: Twistweald",
     "Type": "Ability",
     "Name": "Twisted Song",
     "Cost": "[Quad]",
@@ -859,7 +859,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Vulkyn Flameseekers",
+    "Warband": "Fyreslayers: Vulkyn Flameseekers",
     "Type": "Reaction",
     "Name": "Runic Flare",
     "Cost": "",
@@ -870,7 +870,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Vulkyn Flameseekers",
+    "Warband": "Fyreslayers: Vulkyn Flameseekers",
     "Type": "Ability",
     "Name": "Blazing Impetus",
     "Cost": "[Double]",
@@ -881,7 +881,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Vulkyn Flameseekers",
+    "Warband": "Fyreslayers: Vulkyn Flameseekers",
     "Type": "Ability",
     "Name": "Ignite Weapon",
     "Cost": "[Double]",
@@ -892,7 +892,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Vulkyn Flameseekers",
+    "Warband": "Fyreslayers: Vulkyn Flameseekers",
     "Type": "Ability",
     "Name": "Kyndlebreath",
     "Cost": "[Double]",
@@ -903,7 +903,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Vulkyn Flameseekers",
+    "Warband": "Fyreslayers: Vulkyn Flameseekers",
     "Type": "Ability",
     "Name": "Berserk Rampage",
     "Cost": "[Triple]",
@@ -914,7 +914,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Vulkyn Flameseekers",
+    "Warband": "Fyreslayers: Vulkyn Flameseekers",
     "Type": "Ability",
     "Name": "Creed of Flame",
     "Cost": "[Triple]",
@@ -925,7 +925,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Vulkyn Flameseekers",
+    "Warband": "Fyreslayers: Vulkyn Flameseekers",
     "Type": "Ability",
     "Name": "Aspect of the Scale",
     "Cost": "[Quad]",
@@ -936,7 +936,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Stormcast Eternals Warrior Chamber",
+    "Warband": "Stormcast Eternals: Warrior Chamber",
     "Type": "Ability",
     "Name": "Furious Avengers",
     "Cost": "[Double]",
@@ -947,7 +947,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Stormcast Eternals Warrior Chamber",
+    "Warband": "Stormcast Eternals: Warrior Chamber",
     "Type": "Ability",
     "Name": "Lay Low the Tyrants",
     "Cost": "[Double]",
@@ -958,7 +958,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Stormcast Eternals Warrior Chamber",
+    "Warband": "Stormcast Eternals: Warrior Chamber",
     "Type": "Ability",
     "Name": "Sigmarite Shield Bash",
     "Cost": "[Double]",
@@ -969,7 +969,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Stormcast Eternals Warrior Chamber",
+    "Warband": "Stormcast Eternals: Warrior Chamber",
     "Type": "Ability",
     "Name": "Wings of Divine Life",
     "Cost": "[Double]",
@@ -980,7 +980,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Stormcast Eternals Warrior Chamber",
+    "Warband": "Stormcast Eternals: Warrior Chamber",
     "Type": "Ability",
     "Name": "Darting Attack",
     "Cost": "[Triple]",
@@ -991,7 +991,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Stormcast Eternals Warrior Chamber",
+    "Warband": "Stormcast Eternals: Warrior Chamber",
     "Type": "Ability",
     "Name": "Earth-shattering Blow",
     "Cost": "[Quad]",
@@ -1002,7 +1002,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Stormcast Eternals Ruination Chamber",
+    "Warband": "Stormcast Eternals: Ruination Chamber",
     "Type": "Ability",
     "Name": "Lightning-scoured Soul",
     "Cost": "[Double]",
@@ -1013,7 +1013,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Stormcast Eternals Ruination Chamber",
+    "Warband": "Stormcast Eternals: Ruination Chamber",
     "Type": "Ability",
     "Name": "Through Darkened Skies",
     "Cost": "[Double]",
@@ -1024,7 +1024,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Stormcast Eternals Ruination Chamber",
+    "Warband": "Stormcast Eternals: Ruination Chamber",
     "Type": "Ability",
     "Name": "Memories of Past Glories",
     "Cost": "[Double]",
@@ -1035,7 +1035,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Stormcast Eternals Ruination Chamber",
+    "Warband": "Stormcast Eternals: Ruination Chamber",
     "Type": "Ability",
     "Name": "Sense Unholy Sorcery",
     "Cost": "[Triple]",
@@ -1046,7 +1046,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Stormcast Eternals Ruination Chamber",
+    "Warband": "Stormcast Eternals: Ruination Chamber",
     "Type": "Ability",
     "Name": "Earn an Honourable Death",
     "Cost": "[Triple]",
@@ -1057,7 +1057,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Stormcast Eternals Ruination Chamber",
+    "Warband": "Stormcast Eternals: Ruination Chamber",
     "Type": "Ability",
     "Name": "Blazing Lantern",
     "Cost": "[Triple]",
@@ -1068,7 +1068,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Stormcast Eternals Ruination Chamber",
+    "Warband": "Stormcast Eternals: Ruination Chamber",
     "Type": "Ability",
     "Name": "Deliver Judgement",
     "Cost": "[Quad]",
@@ -1079,7 +1079,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Lumineth Realm-Lords",
+    "Warband": "Lumineth Realm-lords",
     "Type": "Ability",
     "Name": "Shining Company",
     "Cost": "[Double]",
@@ -1090,7 +1090,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Lumineth Realm-Lords",
+    "Warband": "Lumineth Realm-lords",
     "Type": "Ability",
     "Name": "Mountain Stance",
     "Cost": "[Double]",
@@ -1101,7 +1101,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Lumineth Realm-Lords",
+    "Warband": "Lumineth Realm-lords",
     "Type": "Ability",
     "Name": "Go Where the Wind Blows",
     "Cost": "[Double]",
@@ -1112,7 +1112,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Lumineth Realm-Lords",
+    "Warband": "Lumineth Realm-lords",
     "Type": "Ability",
     "Name": "Move Like the Wind",
     "Cost": "[Triple]",
@@ -1123,7 +1123,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Lumineth Realm-Lords",
+    "Warband": "Lumineth Realm-lords",
     "Type": "Ability",
     "Name": "Lances of the Dawn",
     "Cost": "[Triple]",
@@ -1134,7 +1134,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Lumineth Realm-Lords",
+    "Warband": "Lumineth Realm-lords",
     "Type": "Ability",
     "Name": "Perfect Strike",
     "Cost": "[Quad]",
@@ -1145,7 +1145,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Stormcast Eternals Sacrosanct Chamber",
+    "Warband": "Stormcast Eternals: Sacrosanct Chamber",
     "Type": "Ability",
     "Name": "Channelled Empowerment",
     "Cost": "[Double]",
@@ -1156,7 +1156,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Stormcast Eternals Sacrosanct Chamber",
+    "Warband": "Stormcast Eternals: Sacrosanct Chamber",
     "Type": "Ability",
     "Name": "Summon Celestial Lightning",
     "Cost": "[Double]",
@@ -1167,7 +1167,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Stormcast Eternals Sacrosanct Chamber",
+    "Warband": "Stormcast Eternals: Sacrosanct Chamber",
     "Type": "Ability",
     "Name": "Burst of Celestial Lightning",
     "Cost": "[Triple]",
@@ -1178,7 +1178,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Stormcast Eternals Sacrosanct Chamber",
+    "Warband": "Stormcast Eternals: Sacrosanct Chamber",
     "Type": "Ability",
     "Name": "Darting Attack",
     "Cost": "[Triple]",
@@ -1189,7 +1189,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Stormcast Eternals Sacrosanct Chamber",
+    "Warband": "Stormcast Eternals: Sacrosanct Chamber",
     "Type": "Ability",
     "Name": "Soul-shield Channelling",
     "Cost": "[Triple]",
@@ -1200,7 +1200,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Stormcast Eternals Sacrosanct Chamber",
+    "Warband": "Stormcast Eternals: Sacrosanct Chamber",
     "Type": "Ability",
     "Name": "Thunderous Pounce",
     "Cost": "[Quad]",
@@ -1211,7 +1211,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Daughters Of Khaine",
+    "Warband": "Daughters of Khaine",
     "Type": "Ability",
     "Name": "Bathe in Blood",
     "Cost": "[Double]",
@@ -1222,7 +1222,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Daughters Of Khaine",
+    "Warband": "Daughters of Khaine",
     "Type": "Ability",
     "Name": "Turned to Crystal",
     "Cost": "[Double]",
@@ -1233,7 +1233,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Daughters Of Khaine",
+    "Warband": "Daughters of Khaine",
     "Type": "Ability",
     "Name": "Heartseekers",
     "Cost": "[Triple]",
@@ -1244,7 +1244,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Daughters Of Khaine",
+    "Warband": "Daughters of Khaine",
     "Type": "Ability",
     "Name": "Slaughter's Strength",
     "Cost": "[Triple]",
@@ -1255,7 +1255,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Daughters Of Khaine",
+    "Warband": "Daughters of Khaine",
     "Type": "Ability",
     "Name": "Doomfire Bolt",
     "Cost": "[Triple]",
@@ -1266,7 +1266,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Daughters Of Khaine",
+    "Warband": "Daughters of Khaine",
     "Type": "Ability",
     "Name": "Death on the Wind",
     "Cost": "[Quad]",
@@ -1277,7 +1277,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Flesh-Eater Courts",
+    "Warband": "Flesh-eater Courts",
     "Type": "Ability",
     "Name": "Scrabbling Hordes",
     "Cost": "[Double]",
@@ -1288,7 +1288,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Flesh-Eater Courts",
+    "Warband": "Flesh-eater Courts",
     "Type": "Ability",
     "Name": "Hungry Talons",
     "Cost": "[Double]",
@@ -1299,7 +1299,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Flesh-Eater Courts",
+    "Warband": "Flesh-eater Courts",
     "Type": "Ability",
     "Name": "Death Scream",
     "Cost": "[Triple]",
@@ -1310,7 +1310,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Flesh-Eater Courts",
+    "Warband": "Flesh-eater Courts",
     "Type": "Ability",
     "Name": "Predator's Pounce",
     "Cost": "[Triple]",
@@ -1321,7 +1321,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Flesh-Eater Courts",
+    "Warband": "Flesh-eater Courts",
     "Type": "Ability",
     "Name": "The Royal Hunt",
     "Cost": "[Quad]",
@@ -1398,7 +1398,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Royal Beastflayers",
+    "Warband": "Flesh-eater Courts: Royal Beastflayers",
     "Type": "Ability",
     "Name": "Feed the Hounds",
     "Cost": "[Double]",
@@ -1409,7 +1409,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Royal Beastflayers",
+    "Warband": "Flesh-eater Courts: Royal Beastflayers",
     "Type": "Ability",
     "Name": "Sound the Hunt",
     "Cost": "[Double]",
@@ -1420,7 +1420,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Royal Beastflayers",
+    "Warband": "Flesh-eater Courts: Royal Beastflayers",
     "Type": "Ability",
     "Name": "Clambering Horrors",
     "Cost": "[Double]",
@@ -1431,7 +1431,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Royal Beastflayers",
+    "Warband": "Flesh-eater Courts: Royal Beastflayers",
     "Type": "Ability",
     "Name": "Unleash the Hounds",
     "Cost": "[Triple]",
@@ -1442,7 +1442,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Royal Beastflayers",
+    "Warband": "Flesh-eater Courts: Royal Beastflayers",
     "Type": "Ability",
     "Name": "Pack Tactics",
     "Cost": "[Triple]",
@@ -1453,7 +1453,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Royal Beastflayers",
+    "Warband": "Flesh-eater Courts: Royal Beastflayers",
     "Type": "Ability",
     "Name": "No Rest till our Quest is Done",
     "Cost": "[Quad]",
@@ -1530,7 +1530,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Askurgan Trueblades",
+    "Warband": "Soulblight Gravelords: Askurgan Trueblades",
     "Type": "Reaction",
     "Name": "Lofty Disdain",
     "Cost": "",
@@ -1541,7 +1541,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Askurgan Trueblades",
+    "Warband": "Soulblight Gravelords: Askurgan Trueblades",
     "Type": "Ability",
     "Name": "Moment of Savagery",
     "Cost": "[Double]",
@@ -1552,7 +1552,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Askurgan Trueblades",
+    "Warband": "Soulblight Gravelords: Askurgan Trueblades",
     "Type": "Ability",
     "Name": "Beast Familiar",
     "Cost": "[Double]",
@@ -1563,7 +1563,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Askurgan Trueblades",
+    "Warband": "Soulblight Gravelords: Askurgan Trueblades",
     "Type": "Ability",
     "Name": "Terrifying Howl",
     "Cost": "[Double]",
@@ -1574,7 +1574,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Askurgan Trueblades",
+    "Warband": "Soulblight Gravelords: Askurgan Trueblades",
     "Type": "Ability",
     "Name": "Magisterial Poise",
     "Cost": "[Triple]",
@@ -1585,7 +1585,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Askurgan Trueblades",
+    "Warband": "Soulblight Gravelords: Askurgan Trueblades",
     "Type": "Ability",
     "Name": "Perfect Strike",
     "Cost": "[Triple]",
@@ -1596,7 +1596,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Askurgan Trueblades",
+    "Warband": "Soulblight Gravelords: Askurgan Trueblades",
     "Type": "Ability",
     "Name": "Worthy Foes",
     "Cost": "[Quad]",
@@ -1607,7 +1607,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Teratic Cohort",
+    "Warband": "Ossiarch Bonereapers: Teratic Cohort",
     "Type": "Ability",
     "Name": "Bestial Leaps",
     "Cost": "[Double]",
@@ -1618,7 +1618,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Teratic Cohort",
+    "Warband": "Ossiarch Bonereapers: Teratic Cohort",
     "Type": "Ability",
     "Name": "Eyes of Katakross",
     "Cost": "[Double]",
@@ -1629,7 +1629,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Teratic Cohort",
+    "Warband": "Ossiarch Bonereapers: Teratic Cohort",
     "Type": "Ability",
     "Name": "Nadirite Strike",
     "Cost": "[Double]",
@@ -1640,7 +1640,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Teratic Cohort",
+    "Warband": "Ossiarch Bonereapers: Teratic Cohort",
     "Type": "Ability",
     "Name": "Artery-severing Strike",
     "Cost": "[Triple]",
@@ -1651,7 +1651,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Teratic Cohort",
+    "Warband": "Ossiarch Bonereapers: Teratic Cohort",
     "Type": "Ability",
     "Name": "Unleashed Rage",
     "Cost": "[Triple]",
@@ -1662,7 +1662,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Teratic Cohort",
+    "Warband": "Ossiarch Bonereapers: Teratic Cohort",
     "Type": "Ability",
     "Name": "Savagery Unbound",
     "Cost": "[Quad]",
@@ -1673,7 +1673,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "ossiarch-bonereapers",
+    "Warband": "Ossiarch Bonereapers",
     "Type": "Ability",
     "Name": "Nadirite Weapon",
     "Cost": "[Double]",
@@ -1684,7 +1684,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "ossiarch-bonereapers",
+    "Warband": "Ossiarch Bonereapers",
     "Type": "Ability",
     "Name": "Form Shieldwall",
     "Cost": "[Double]",
@@ -1695,7 +1695,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "ossiarch-bonereapers",
+    "Warband": "Ossiarch Bonereapers",
     "Type": "Ability",
     "Name": "Hunt and Kill",
     "Cost": "[Double]",
@@ -1706,7 +1706,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "ossiarch-bonereapers",
+    "Warband": "Ossiarch Bonereapers",
     "Type": "Ability",
     "Name": "Deathrider Charge",
     "Cost": "[Triple]",
@@ -1717,7 +1717,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "ossiarch-bonereapers",
+    "Warband": "Ossiarch Bonereapers",
     "Type": "Ability",
     "Name": "Unbridled Ferocity",
     "Cost": "[Triple]",
@@ -1728,7 +1728,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "ossiarch-bonereapers",
+    "Warband": "Ossiarch Bonereapers",
     "Type": "Ability",
     "Name": "Blade-strike Aspect",
     "Cost": "[Quad]",
@@ -1827,7 +1827,7 @@
   },
   {
     "Grand Alliance": "Destruction",
-    "Warband": "Kruleboyz Monsta-Killaz",
+    "Warband": "Kruleboyz: Monsta-killaz",
     "Type": "Reaction",
     "Name": "Krule Trap",
     "Cost": "",
@@ -1838,7 +1838,7 @@
   },
   {
     "Grand Alliance": "Destruction",
-    "Warband": "Kruleboyz Monsta-Killaz",
+    "Warband": "Kruleboyz: Monsta-killaz",
     "Type": "Ability",
     "Name": "Krule Taunt",
     "Cost": "[Double]",
@@ -1849,7 +1849,7 @@
   },
   {
     "Grand Alliance": "Destruction",
-    "Warband": "Kruleboyz Monsta-Killaz",
+    "Warband": "Kruleboyz: Monsta-killaz",
     "Type": "Ability",
     "Name": "Rip It Out",
     "Cost": "[Double]",
@@ -1860,7 +1860,7 @@
   },
   {
     "Grand Alliance": "Destruction",
-    "Warband": "Kruleboyz Monsta-Killaz",
+    "Warband": "Kruleboyz: Monsta-killaz",
     "Type": "Ability",
     "Name": "Krule Stabbin'",
     "Cost": "[Double]",
@@ -1871,7 +1871,7 @@
   },
   {
     "Grand Alliance": "Destruction",
-    "Warband": "Kruleboyz Monsta-Killaz",
+    "Warband": "Kruleboyz: Monsta-killaz",
     "Type": "Ability",
     "Name": "Saw 'Em Up",
     "Cost": "[Triple]",
@@ -1882,7 +1882,7 @@
   },
   {
     "Grand Alliance": "Destruction",
-    "Warband": "Kruleboyz Monsta-Killaz",
+    "Warband": "Kruleboyz: Monsta-killaz",
     "Type": "Ability",
     "Name": "Drum and Holler",
     "Cost": "[Triple]",
@@ -1893,7 +1893,7 @@
   },
   {
     "Grand Alliance": "Destruction",
-    "Warband": "Kruleboyz Monsta-Killaz",
+    "Warband": "Kruleboyz: Monsta-killaz",
     "Type": "Ability",
     "Name": "Nasty Muggin'",
     "Cost": "[Quad]",
@@ -2014,7 +2014,7 @@
   },
   {
     "Grand Alliance": "Destruction",
-    "Warband": "Gorger Mawpack",
+    "Warband": "Ogor Mawtribes: Gorger Mawpack",
     "Type": "Reaction",
     "Name": "Rending Bite",
     "Cost": "",
@@ -2025,7 +2025,7 @@
   },
   {
     "Grand Alliance": "Destruction",
-    "Warband": "Gorger Mawpack",
+    "Warband": "Ogor Mawtribes: Gorger Mawpack",
     "Type": "Ability",
     "Name": "Bounding Leaps",
     "Cost": "[Double]",
@@ -2036,7 +2036,7 @@
   },
   {
     "Grand Alliance": "Destruction",
-    "Warband": "Gorger Mawpack",
+    "Warband": "Ogor Mawtribes: Gorger Mawpack",
     "Type": "Ability",
     "Name": "Glimmer of Consciousness",
     "Cost": "[Double]",
@@ -2047,7 +2047,7 @@
   },
   {
     "Grand Alliance": "Destruction",
-    "Warband": "Gorger Mawpack",
+    "Warband": "Ogor Mawtribes: Gorger Mawpack",
     "Type": "Ability",
     "Name": "Unnatural Force",
     "Cost": "[Double]",
@@ -2058,7 +2058,7 @@
   },
   {
     "Grand Alliance": "Destruction",
-    "Warband": "Gorger Mawpack",
+    "Warband": "Ogor Mawtribes: Gorger Mawpack",
     "Type": "Ability",
     "Name": "Agonising Roar",
     "Cost": "[Triple]",
@@ -2069,7 +2069,7 @@
   },
   {
     "Grand Alliance": "Destruction",
-    "Warband": "Gorger Mawpack",
+    "Warband": "Ogor Mawtribes: Gorger Mawpack",
     "Type": "Ability",
     "Name": "Maddened Blows",
     "Cost": "[Triple]",
@@ -2080,7 +2080,7 @@
   },
   {
     "Grand Alliance": "Destruction",
-    "Warband": "Gorger Mawpack",
+    "Warband": "Ogor Mawtribes: Gorger Mawpack",
     "Type": "Ability",
     "Name": "Starving Rampage",
     "Cost": "[Quad]",
@@ -2157,7 +2157,7 @@
   },
   {
     "Grand Alliance": "Destruction",
-    "Warband": "Monsters Of Destruction",
+    "Warband": "Monsters of Destruction",
     "Type": "Ability",
     "Name": "Drunken Stagger",
     "Cost": "[Double]",
@@ -2168,7 +2168,7 @@
   },
   {
     "Grand Alliance": "Destruction",
-    "Warband": "Monsters Of Destruction",
+    "Warband": "Monsters of Destruction",
     "Type": "Ability",
     "Name": "Mighty Kick",
     "Cost": "[Triple]",
@@ -2179,7 +2179,7 @@
   },
   {
     "Grand Alliance": "Destruction",
-    "Warband": "Monsters Of Destruction",
+    "Warband": "Monsters of Destruction",
     "Type": "Ability",
     "Name": "Vicious 'Eadbutt",
     "Cost": "[Quad]",
@@ -2300,7 +2300,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Untamed Beasts",
+    "Warband": "Slaves to Darkness: Untamed Beasts",
     "Type": "Ability",
     "Name": "Savage Fury",
     "Cost": "[Double]",
@@ -2311,7 +2311,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Untamed Beasts",
+    "Warband": "Slaves to Darkness: Untamed Beasts",
     "Type": "Ability",
     "Name": "All-out Attack",
     "Cost": "[Double]",
@@ -2322,7 +2322,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Untamed Beasts",
+    "Warband": "Slaves to Darkness: Untamed Beasts",
     "Type": "Ability",
     "Name": "Beastmaster",
     "Cost": "[Double]",
@@ -2333,7 +2333,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Untamed Beasts",
+    "Warband": "Slaves to Darkness: Untamed Beasts",
     "Type": "Ability",
     "Name": "Pounce",
     "Cost": "[Triple]",
@@ -2344,7 +2344,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Untamed Beasts",
+    "Warband": "Slaves to Darkness: Untamed Beasts",
     "Type": "Ability",
     "Name": "Harpoon Snag",
     "Cost": "[Triple]",
@@ -2355,7 +2355,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Untamed Beasts",
+    "Warband": "Slaves to Darkness: Untamed Beasts",
     "Type": "Ability",
     "Name": "Unleash the Beast",
     "Cost": "[Quad]",
@@ -2366,7 +2366,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "The Unmade",
+    "Warband": "Slaves to Darkness: The Unmade",
     "Type": "Ability",
     "Name": "Nightmarish Visage",
     "Cost": "[Double]",
@@ -2377,7 +2377,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "The Unmade",
+    "Warband": "Slaves to Darkness: The Unmade",
     "Type": "Ability",
     "Name": "Barbed Strike",
     "Cost": "[Double]",
@@ -2388,7 +2388,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "The Unmade",
+    "Warband": "Slaves to Darkness: The Unmade",
     "Type": "Ability",
     "Name": "Chain Garrotte",
     "Cost": "[Double]",
@@ -2399,7 +2399,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "The Unmade",
+    "Warband": "Slaves to Darkness: The Unmade",
     "Type": "Ability",
     "Name": "Flaying Frenzy",
     "Cost": "[Triple]",
@@ -2410,7 +2410,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "The Unmade",
+    "Warband": "Slaves to Darkness: The Unmade",
     "Type": "Ability",
     "Name": "Vessel of Torment",
     "Cost": "[Triple]",
@@ -2421,7 +2421,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "The Unmade",
+    "Warband": "Slaves to Darkness: The Unmade",
     "Type": "Ability",
     "Name": "Gift of Agony",
     "Cost": "[Quad]",
@@ -2432,7 +2432,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Splintered Fang",
+    "Warband": "Slaves to Darkness: Splintered Fang",
     "Type": "Ability",
     "Name": "Poisoned Attacks",
     "Cost": "[Double]",
@@ -2443,7 +2443,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Splintered Fang",
+    "Warband": "Slaves to Darkness: Splintered Fang",
     "Type": "Ability",
     "Name": "Ensnaring Net",
     "Cost": "[Double]",
@@ -2454,7 +2454,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Splintered Fang",
+    "Warband": "Slaves to Darkness: Splintered Fang",
     "Type": "Ability",
     "Name": "Fanged Buckler",
     "Cost": "[Double]",
@@ -2465,7 +2465,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Splintered Fang",
+    "Warband": "Slaves to Darkness: Splintered Fang",
     "Type": "Ability",
     "Name": "Snake Charmer",
     "Cost": "[Triple]",
@@ -2476,7 +2476,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Splintered Fang",
+    "Warband": "Slaves to Darkness: Splintered Fang",
     "Type": "Ability",
     "Name": "Relentless Assault",
     "Cost": "[Triple]",
@@ -2487,7 +2487,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Splintered Fang",
+    "Warband": "Slaves to Darkness: Splintered Fang",
     "Type": "Ability",
     "Name": "Paralysing Venom",
     "Cost": "[Quad]",
@@ -2498,7 +2498,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Helsmiths Of Hashut",
+    "Warband": "Helsmiths of Hashut",
     "Type": "Ability",
     "Name": "Black-hearted Conqueror",
     "Cost": "[Double]",
@@ -2509,7 +2509,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Helsmiths Of Hashut",
+    "Warband": "Helsmiths of Hashut",
     "Type": "Ability",
     "Name": "Daemonsmithing",
     "Cost": "[Double]",
@@ -2520,7 +2520,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Helsmiths Of Hashut",
+    "Warband": "Helsmiths of Hashut",
     "Type": "Ability",
     "Name": "Leave the Land in Ruin",
     "Cost": "[Double]",
@@ -2531,7 +2531,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Helsmiths Of Hashut",
+    "Warband": "Helsmiths of Hashut",
     "Type": "Ability",
     "Name": "Scorched Remains",
     "Cost": "[Double]",
@@ -2542,7 +2542,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Helsmiths Of Hashut",
+    "Warband": "Helsmiths of Hashut",
     "Type": "Ability",
     "Name": "Disciplined March",
     "Cost": "[Double]",
@@ -2553,7 +2553,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Helsmiths Of Hashut",
+    "Warband": "Helsmiths of Hashut",
     "Type": "Ability",
     "Name": "Sacred Gong",
     "Cost": "[Double]",
@@ -2564,7 +2564,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Helsmiths Of Hashut",
+    "Warband": "Helsmiths of Hashut",
     "Type": "Ability",
     "Name": "Daemonic Furnace Heat",
     "Cost": "[Double]",
@@ -2575,7 +2575,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Helsmiths Of Hashut",
+    "Warband": "Helsmiths of Hashut",
     "Type": "Ability",
     "Name": "Furnace Blessing",
     "Cost": "[Triple]",
@@ -2586,7 +2586,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Helsmiths Of Hashut",
+    "Warband": "Helsmiths of Hashut",
     "Type": "Ability",
     "Name": "Hateful Hail",
     "Cost": "[Triple]",
@@ -2597,7 +2597,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Helsmiths Of Hashut",
+    "Warband": "Helsmiths of Hashut",
     "Type": "Ability",
     "Name": "Crush the Unworthy",
     "Cost": "[Triple]",
@@ -2608,7 +2608,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Helsmiths Of Hashut",
+    "Warband": "Helsmiths of Hashut",
     "Type": "Ability",
     "Name": "Zealous Counter-attack",
     "Cost": "[Triple]",
@@ -2619,7 +2619,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Helsmiths Of Hashut",
+    "Warband": "Helsmiths of Hashut",
     "Type": "Ability",
     "Name": "Daemonic Empowerment",
     "Cost": "[Quad]",
@@ -2630,7 +2630,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "disciples-of-tzeentch-daemons",
+    "Warband": "Disciples of Tzeentch: Daemons",
     "Type": "Reaction",
     "Name": "Twist of Fate",
     "Cost": "",
@@ -2641,7 +2641,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "disciples-of-tzeentch-daemons",
+    "Warband": "Disciples of Tzeentch: Daemons",
     "Type": "Reaction",
     "Name": "Split",
     "Cost": "",
@@ -2652,7 +2652,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "disciples-of-tzeentch-daemons",
+    "Warband": "Disciples of Tzeentch: Daemons",
     "Type": "Reaction",
     "Name": "Split Again",
     "Cost": "",
@@ -2663,7 +2663,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "disciples-of-tzeentch-daemons",
+    "Warband": "Disciples of Tzeentch: Daemons",
     "Type": "Ability",
     "Name": "Locus of Sorcery",
     "Cost": "[Double]",
@@ -2674,7 +2674,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "disciples-of-tzeentch-daemons",
+    "Warband": "Disciples of Tzeentch: Daemons",
     "Type": "Ability",
     "Name": "Latching Bite",
     "Cost": "[Triple]",
@@ -2685,7 +2685,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "disciples-of-tzeentch-daemons",
+    "Warband": "Disciples of Tzeentch: Daemons",
     "Type": "Ability",
     "Name": "Capricious Warpflame",
     "Cost": "[Quad]",
@@ -2696,7 +2696,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "claws-of-karanak",
+    "Warband": "Blades of Khorne: Claws of Karanak",
     "Type": "Ability",
     "Name": "Blood for the Blood God",
     "Cost": "[Double]",
@@ -2707,7 +2707,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "claws-of-karanak",
+    "Warband": "Blades of Khorne: Claws of Karanak",
     "Type": "Ability",
     "Name": "Flaming Breath",
     "Cost": "[Double]",
@@ -2718,7 +2718,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "claws-of-karanak",
+    "Warband": "Blades of Khorne: Claws of Karanak",
     "Type": "Ability",
     "Name": "Pack Hunters",
     "Cost": "[Double]",
@@ -2729,7 +2729,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "claws-of-karanak",
+    "Warband": "Blades of Khorne: Claws of Karanak",
     "Type": "Ability",
     "Name": "Horrifying Trophies",
     "Cost": "[Triple]",
@@ -2740,7 +2740,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "claws-of-karanak",
+    "Warband": "Blades of Khorne: Claws of Karanak",
     "Type": "Ability",
     "Name": "Scent of Weakness",
     "Cost": "[Triple]",
@@ -2751,7 +2751,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "claws-of-karanak",
+    "Warband": "Blades of Khorne: Claws of Karanak",
     "Type": "Ability",
     "Name": "Savage Mauling",
     "Cost": "[Quad]",
@@ -2762,7 +2762,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Tarantulos Brood",
+    "Warband": "Slaves to Darkness: Tarantulos Brood",
     "Type": "Ability",
     "Name": "Scuttling Symbiosis",
     "Cost": "[Double]",
@@ -2773,7 +2773,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Tarantulos Brood",
+    "Warband": "Slaves to Darkness: Tarantulos Brood",
     "Type": "Ability",
     "Name": "Silken Strangle-nets",
     "Cost": "[Double]",
@@ -2784,7 +2784,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Tarantulos Brood",
+    "Warband": "Slaves to Darkness: Tarantulos Brood",
     "Type": "Ability",
     "Name": "Skittering Ascent",
     "Cost": "[Double]",
@@ -2795,7 +2795,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Tarantulos Brood",
+    "Warband": "Slaves to Darkness: Tarantulos Brood",
     "Type": "Ability",
     "Name": "Envenomed Projectile",
     "Cost": "[Triple]",
@@ -2806,7 +2806,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Tarantulos Brood",
+    "Warband": "Slaves to Darkness: Tarantulos Brood",
     "Type": "Ability",
     "Name": "Creeping Summons",
     "Cost": "[Triple]",
@@ -2817,7 +2817,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Tarantulos Brood",
+    "Warband": "Slaves to Darkness: Tarantulos Brood",
     "Type": "Ability",
     "Name": "Gifts of the Eightfold Watcher",
     "Cost": "[Quad]",
@@ -2883,7 +2883,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Cypher Lords",
+    "Warband": "Slaves to Darkness: Cypher Lords",
     "Type": "Ability",
     "Name": "Throwing Stars and Chakrams",
     "Cost": "[Double]",
@@ -2894,7 +2894,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Cypher Lords",
+    "Warband": "Slaves to Darkness: Cypher Lords",
     "Type": "Ability",
     "Name": "Acrobatic Leap",
     "Cost": "[Double]",
@@ -2905,7 +2905,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Cypher Lords",
+    "Warband": "Slaves to Darkness: Cypher Lords",
     "Type": "Ability",
     "Name": "Low Sweeping Blow",
     "Cost": "[Double]",
@@ -2916,7 +2916,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Cypher Lords",
+    "Warband": "Slaves to Darkness: Cypher Lords",
     "Type": "Ability",
     "Name": "Shadowy Recall",
     "Cost": "[Triple]",
@@ -2927,7 +2927,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Cypher Lords",
+    "Warband": "Slaves to Darkness: Cypher Lords",
     "Type": "Ability",
     "Name": "Shattered Gloom Globe",
     "Cost": "[Triple]",
@@ -2938,7 +2938,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Cypher Lords",
+    "Warband": "Slaves to Darkness: Cypher Lords",
     "Type": "Ability",
     "Name": "Spinning Somersault Strike",
     "Cost": "[Quad]",
@@ -2949,7 +2949,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Iron Golem",
+    "Warband": "Slaves to Darkness: Iron Golem",
     "Type": "Ability",
     "Name": "Throw Bolas",
     "Cost": "[Double]",
@@ -2960,7 +2960,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Iron Golem",
+    "Warband": "Slaves to Darkness: Iron Golem",
     "Type": "Ability",
     "Name": "Spine-crushing Blow",
     "Cost": "[Double]",
@@ -2971,7 +2971,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Iron Golem",
+    "Warband": "Slaves to Darkness: Iron Golem",
     "Type": "Ability",
     "Name": "Lead with Strength",
     "Cost": "[Double]",
@@ -2982,7 +2982,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Iron Golem",
+    "Warband": "Slaves to Darkness: Iron Golem",
     "Type": "Ability",
     "Name": "Living Battering Ram",
     "Cost": "[Triple]",
@@ -2993,7 +2993,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Iron Golem",
+    "Warband": "Slaves to Darkness: Iron Golem",
     "Type": "Ability",
     "Name": "Stand Defiant",
     "Cost": "[Triple]",
@@ -3004,7 +3004,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Iron Golem",
+    "Warband": "Slaves to Darkness: Iron Golem",
     "Type": "Ability",
     "Name": "Whirlwind of Death",
     "Cost": "[Quad]",
@@ -3015,7 +3015,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Monsters of Chaos",
+    "Warband": "Monsters of Chaos (Chaotic Beasts)",
     "Type": "Ability",
     "Name": "Tail Whip",
     "Cost": "[Double]",
@@ -3026,7 +3026,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Monsters of Chaos",
+    "Warband": "Monsters of Chaos (Chaotic Beasts)",
     "Type": "Ability",
     "Name": "Leonine Roar",
     "Cost": "[Triple]",
@@ -3037,7 +3037,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Monsters of Chaos",
+    "Warband": "Monsters of Chaos (Chaotic Beasts)",
     "Type": "Ability",
     "Name": "Draconic Head's Fiery Breath",
     "Cost": "[Quad]",
@@ -3048,7 +3048,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Maggotkin Of Nurgle: Daemons",
+    "Warband": "Maggotkin of Nurgle: Daemons",
     "Type": "Ability",
     "Name": "Disgustingly Resilient",
     "Cost": "[Double]",
@@ -3059,7 +3059,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Maggotkin Of Nurgle: Daemons",
+    "Warband": "Maggotkin of Nurgle: Daemons",
     "Type": "Ability",
     "Name": "Acidic Slime Trail",
     "Cost": "[Double]",
@@ -3070,7 +3070,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Maggotkin Of Nurgle: Daemons",
+    "Warband": "Maggotkin of Nurgle: Daemons",
     "Type": "Ability",
     "Name": "Venomous Sting",
     "Cost": "[Double]",
@@ -3081,7 +3081,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Maggotkin Of Nurgle: Daemons",
+    "Warband": "Maggotkin of Nurgle: Daemons",
     "Type": "Ability",
     "Name": "Cloud of Flies",
     "Cost": "[Triple]",
@@ -3092,7 +3092,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Maggotkin Of Nurgle: Daemons",
+    "Warband": "Maggotkin of Nurgle: Daemons",
     "Type": "Ability",
     "Name": "Endless Swarm",
     "Cost": "[Quad]",
@@ -3103,7 +3103,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Corvus Cabal",
+    "Warband": "Slaves to Darkness: Corvus Cabal",
     "Type": "Ability",
     "Name": "Raven Dart",
     "Cost": "[Double]",
@@ -3114,7 +3114,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Corvus Cabal",
+    "Warband": "Slaves to Darkness: Corvus Cabal",
     "Type": "Ability",
     "Name": "Swift Climb",
     "Cost": "[Double]",
@@ -3125,7 +3125,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Corvus Cabal",
+    "Warband": "Slaves to Darkness: Corvus Cabal",
     "Type": "Ability",
     "Name": "Harrying Raven",
     "Cost": "[Double]",
@@ -3136,7 +3136,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Corvus Cabal",
+    "Warband": "Slaves to Darkness: Corvus Cabal",
     "Type": "Ability",
     "Name": "Swooping Attack",
     "Cost": "[Triple]",
@@ -3147,7 +3147,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Corvus Cabal",
+    "Warband": "Slaves to Darkness: Corvus Cabal",
     "Type": "Ability",
     "Name": "Grisly Trophy",
     "Cost": "[Triple]",
@@ -3158,7 +3158,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Corvus Cabal",
+    "Warband": "Slaves to Darkness: Corvus Cabal",
     "Type": "Ability",
     "Name": "Death from Above",
     "Cost": "[Quad]",
@@ -3169,7 +3169,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Maggotkin Of Nurgle: Rotbringers",
+    "Warband": "Maggotkin of Nurgle: Rotbringers",
     "Type": "Ability",
     "Name": "Spurting Mucus",
     "Cost": "[Double]",
@@ -3180,7 +3180,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Maggotkin Of Nurgle: Rotbringers",
+    "Warband": "Maggotkin of Nurgle: Rotbringers",
     "Type": "Ability",
     "Name": "Venomous Sting",
     "Cost": "[Double]",
@@ -3191,7 +3191,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Maggotkin Of Nurgle: Rotbringers",
+    "Warband": "Maggotkin of Nurgle: Rotbringers",
     "Type": "Ability",
     "Name": "Toll of the Sonorous Tocsin",
     "Cost": "[Double]",
@@ -3202,7 +3202,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Maggotkin Of Nurgle: Rotbringers",
+    "Warband": "Maggotkin of Nurgle: Rotbringers",
     "Type": "Ability",
     "Name": "Blighted Icon",
     "Cost": "[Triple]",
@@ -3213,7 +3213,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Maggotkin Of Nurgle: Rotbringers",
+    "Warband": "Maggotkin of Nurgle: Rotbringers",
     "Type": "Ability",
     "Name": "Unnatural Regeneration",
     "Cost": "[Triple]",
@@ -3224,7 +3224,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Blades Of Khorne: Bloodbound",
+    "Warband": "Blades of Khorne: Bloodbound",
     "Type": "Ability",
     "Name": "Blood for the Blood God",
     "Cost": "[Double]",
@@ -3235,7 +3235,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Blades Of Khorne: Bloodbound",
+    "Warband": "Blades of Khorne: Bloodbound",
     "Type": "Ability",
     "Name": "Gorefist",
     "Cost": "[Double]",
@@ -3246,7 +3246,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Blades Of Khorne: Bloodbound",
+    "Warband": "Blades of Khorne: Bloodbound",
     "Type": "Ability",
     "Name": "Lashing Bone Tentacles",
     "Cost": "[Double]",
@@ -3257,7 +3257,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Blades Of Khorne: Bloodbound",
+    "Warband": "Blades of Khorne: Bloodbound",
     "Type": "Ability",
     "Name": "Murderous Charge",
     "Cost": "[Triple]",
@@ -3268,7 +3268,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Blades Of Khorne: Bloodbound",
+    "Warband": "Blades of Khorne: Bloodbound",
     "Type": "Ability",
     "Name": "Daemon-forged Weapons",
     "Cost": "[Triple]",
@@ -3279,7 +3279,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Blades Of Khorne: Bloodbound",
+    "Warband": "Blades of Khorne: Bloodbound",
     "Type": "Ability",
     "Name": "Blood-fuelled Assault",
     "Cost": "[Quad]",
@@ -3290,7 +3290,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Darkoath Savagers",
+    "Warband": "Slaves to Darkness: Darkoath Savagers",
     "Type": "Ability",
     "Name": "A Vow Fulfilled",
     "Cost": "[Double]",
@@ -3301,7 +3301,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Darkoath Savagers",
+    "Warband": "Slaves to Darkness: Darkoath Savagers",
     "Type": "Ability",
     "Name": "Visions of Glory",
     "Cost": "[Double]",
@@ -3312,7 +3312,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Darkoath Savagers",
+    "Warband": "Slaves to Darkness: Darkoath Savagers",
     "Type": "Ability",
     "Name": "Display of Brutality",
     "Cost": "[Double]",
@@ -3323,7 +3323,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Darkoath Savagers",
+    "Warband": "Slaves to Darkness: Darkoath Savagers",
     "Type": "Ability",
     "Name": "Furious Rampage",
     "Cost": "[Triple]",
@@ -3334,7 +3334,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Darkoath Savagers",
+    "Warband": "Slaves to Darkness: Darkoath Savagers",
     "Type": "Ability",
     "Name": "Curse of Withering",
     "Cost": "[Quad]",
@@ -3345,7 +3345,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Darkoath Savagers",
+    "Warband": "Slaves to Darkness: Darkoath Savagers",
     "Type": "Ability",
     "Name": "Deathblow",
     "Cost": "[Quad]",
@@ -3356,7 +3356,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Spire Tyrants",
+    "Warband": "Slaves to Darkness: Spire Tyrants",
     "Type": "Ability",
     "Name": "Pit Fighter",
     "Cost": "[Double]",
@@ -3367,7 +3367,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Spire Tyrants",
+    "Warband": "Slaves to Darkness: Spire Tyrants",
     "Type": "Ability",
     "Name": "Gladiator's Net",
     "Cost": "[Double]",
@@ -3378,7 +3378,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Spire Tyrants",
+    "Warband": "Slaves to Darkness: Spire Tyrants",
     "Type": "Ability",
     "Name": "Shield Ram",
     "Cost": "[Double]",
@@ -3389,7 +3389,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Spire Tyrants",
+    "Warband": "Slaves to Darkness: Spire Tyrants",
     "Type": "Ability",
     "Name": "Readied Stance",
     "Cost": "[Triple]",
@@ -3400,7 +3400,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Spire Tyrants",
+    "Warband": "Slaves to Darkness: Spire Tyrants",
     "Type": "Ability",
     "Name": "Champion of the Warpits",
     "Cost": "[Triple]",
@@ -3411,7 +3411,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Spire Tyrants",
+    "Warband": "Slaves to Darkness: Spire Tyrants",
     "Type": "Ability",
     "Name": "Brutal Strike",
     "Cost": "[Quad]",
@@ -3422,7 +3422,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Hedonites Of Slaanesh: Sybarites",
+    "Warband": "Hedonites of Slaanesh: Sybarites",
     "Type": "Ability",
     "Name": "Unrivalled Velocity",
     "Cost": "[Double]",
@@ -3433,7 +3433,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Hedonites Of Slaanesh: Sybarites",
+    "Warband": "Hedonites of Slaanesh: Sybarites",
     "Type": "Ability",
     "Name": "Dance of the Wailing Blade",
     "Cost": "[Double]",
@@ -3444,7 +3444,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Hedonites Of Slaanesh: Sybarites",
+    "Warband": "Hedonites of Slaanesh: Sybarites",
     "Type": "Ability",
     "Name": "Slaves to Impulse",
     "Cost": "[Double]",
@@ -3455,7 +3455,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Hedonites Of Slaanesh: Sybarites",
+    "Warband": "Hedonites of Slaanesh: Sybarites",
     "Type": "Ability",
     "Name": "Impaling Strike",
     "Cost": "[Triple]",
@@ -3466,7 +3466,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Hedonites Of Slaanesh: Sybarites",
+    "Warband": "Hedonites of Slaanesh: Sybarites",
     "Type": "Ability",
     "Name": "Volley of Tearing Blades",
     "Cost": "[Triple]",
@@ -3477,7 +3477,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Hedonites Of Slaanesh: Sybarites",
+    "Warband": "Hedonites of Slaanesh: Sybarites",
     "Type": "Ability",
     "Name": "Ego-driven Excess",
     "Cost": "[Quad]",
@@ -3488,7 +3488,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "The Horns Of Hashut",
+    "Warband": "Slaves to Darkness: The Horns of Hashut",
     "Type": "Ability",
     "Name": "Merciless Cruelty",
     "Cost": "[Double]",
@@ -3499,7 +3499,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "The Horns Of Hashut",
+    "Warband": "Slaves to Darkness: The Horns of Hashut",
     "Type": "Ability",
     "Name": "Stampede of Iron",
     "Cost": "[Double]",
@@ -3510,7 +3510,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "The Horns Of Hashut",
+    "Warband": "Slaves to Darkness: The Horns of Hashut",
     "Type": "Ability",
     "Name": "Lay to Waste",
     "Cost": "[Double]",
@@ -3521,7 +3521,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "The Horns Of Hashut",
+    "Warband": "Slaves to Darkness: The Horns of Hashut",
     "Type": "Ability",
     "Name": "Engulfing Flames of Dark Artifice",
     "Cost": "[Triple]",
@@ -3532,7 +3532,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "The Horns Of Hashut",
+    "Warband": "Slaves to Darkness: The Horns of Hashut",
     "Type": "Ability",
     "Name": "Ash Bomb",
     "Cost": "[Triple]",
@@ -3543,7 +3543,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "The Horns Of Hashut",
+    "Warband": "Slaves to Darkness: The Horns of Hashut",
     "Type": "Ability",
     "Name": "Unleash the Raging Taurus",
     "Cost": "[Quad]",
@@ -3554,7 +3554,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Scions of the Flame",
+    "Warband": "Slaves to Darkness: Scions of the Flame",
     "Type": "Ability",
     "Name": "Fiery Might",
     "Cost": "[Double]",
@@ -3565,7 +3565,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Scions of the Flame",
+    "Warband": "Slaves to Darkness: Scions of the Flame",
     "Type": "Ability",
     "Name": "Beheading Strike",
     "Cost": "[Double]",
@@ -3576,7 +3576,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Scions of the Flame",
+    "Warband": "Slaves to Darkness: Scions of the Flame",
     "Type": "Ability",
     "Name": "Throw Fire Bomb",
     "Cost": "[Double]",
@@ -3587,7 +3587,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Scions of the Flame",
+    "Warband": "Slaves to Darkness: Scions of the Flame",
     "Type": "Ability",
     "Name": "Inferno",
     "Cost": "[Triple]",
@@ -3598,7 +3598,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Scions of the Flame",
+    "Warband": "Slaves to Darkness: Scions of the Flame",
     "Type": "Ability",
     "Name": "Ignited Fervour",
     "Cost": "[Triple]",
@@ -3609,7 +3609,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Scions of the Flame",
+    "Warband": "Slaves to Darkness: Scions of the Flame",
     "Type": "Ability",
     "Name": "Engulf in Flames",
     "Cost": "[Quad]",
@@ -3620,7 +3620,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Chaos Legionnaries",
+    "Warband": "Slaves to Darkness: Chaos Legionnaires",
     "Type": "Ability",
     "Name": "Shield Ram",
     "Cost": "[Double]",
@@ -3631,7 +3631,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Chaos Legionnaries",
+    "Warband": "Slaves to Darkness: Chaos Legionnaires",
     "Type": "Ability",
     "Name": "Dark Pact",
     "Cost": "[Double]",
@@ -3642,7 +3642,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Chaos Legionnaries",
+    "Warband": "Slaves to Darkness: Chaos Legionnaires",
     "Type": "Ability",
     "Name": "Brutal Swing",
     "Cost": "[Double]",
@@ -3653,7 +3653,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Chaos Legionnaries",
+    "Warband": "Slaves to Darkness: Chaos Legionnaires",
     "Type": "Ability",
     "Name": "Headlong Charge",
     "Cost": "[Triple]",
@@ -3664,7 +3664,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Chaos Legionnaries",
+    "Warband": "Slaves to Darkness: Chaos Legionnaires",
     "Type": "Ability",
     "Name": "The True Master's Favour",
     "Cost": "[Triple]",
@@ -3675,7 +3675,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Chaos Legionnaries",
+    "Warband": "Slaves to Darkness: Chaos Legionnaires",
     "Type": "Ability",
     "Name": "Wrath of the First Prince",
     "Cost": "[Quad]",
@@ -3686,7 +3686,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Darkoath",
+    "Warband": "Slaves to Darkness: Darkoath",
     "Type": "Ability",
     "Name": "Oath of Murder",
     "Cost": "[Double]",
@@ -3697,7 +3697,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Darkoath",
+    "Warband": "Slaves to Darkness: Darkoath",
     "Type": "Ability",
     "Name": "Swift Attacker",
     "Cost": "[Double]",
@@ -3708,7 +3708,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Darkoath",
+    "Warband": "Slaves to Darkness: Darkoath",
     "Type": "Ability",
     "Name": "Raider’s Tenacity",
     "Cost": "[Double]",
@@ -3719,7 +3719,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Darkoath",
+    "Warband": "Slaves to Darkness: Darkoath",
     "Type": "Ability",
     "Name": "Warleader",
     "Cost": "[Tripe]",
@@ -3730,7 +3730,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Darkoath",
+    "Warband": "Slaves to Darkness: Darkoath",
     "Type": "Ability",
     "Name": "Rally the Tribes",
     "Cost": "[Triple]",
@@ -3741,7 +3741,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Darkoath",
+    "Warband": "Slaves to Darkness: Darkoath",
     "Type": "Ability",
     "Name": "Eye of the Dark Patron",
     "Cost": "[Quad]",
@@ -3818,7 +3818,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Disciples Of Tzeentch: Arcanites",
+    "Warband": "Disciples of Tzeentch: Arcanites",
     "Type": "Ability",
     "Name": "Uttered Words of Arcane Power",
     "Cost": "[Double]",
@@ -3829,7 +3829,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Disciples Of Tzeentch: Arcanites",
+    "Warband": "Disciples of Tzeentch: Arcanites",
     "Type": "Ability",
     "Name": "Vicious Beak",
     "Cost": "[Double]",
@@ -3840,7 +3840,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Disciples Of Tzeentch: Arcanites",
+    "Warband": "Disciples of Tzeentch: Arcanites",
     "Type": "Ability",
     "Name": "Vulcharc",
     "Cost": "[Double]",
@@ -3851,7 +3851,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Disciples Of Tzeentch: Arcanites",
+    "Warband": "Disciples of Tzeentch: Arcanites",
     "Type": "Ability",
     "Name": "Guided by the Future",
     "Cost": "[Triple]",
@@ -3862,7 +3862,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Disciples Of Tzeentch: Arcanites",
+    "Warband": "Disciples of Tzeentch: Arcanites",
     "Type": "Ability",
     "Name": "Guided by the Past",
     "Cost": "[Triple]",
@@ -3873,7 +3873,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "skaven",
+    "Warband": "Skaven",
     "Type": "Ability",
     "Name": "Scurry Away",
     "Cost": "[Double]",
@@ -3884,7 +3884,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "skaven",
+    "Warband": "Skaven",
     "Type": "Ability",
     "Name": "Crack the Whip",
     "Cost": "[Double]",
@@ -3895,7 +3895,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "skaven",
+    "Warband": "Skaven",
     "Type": "Ability",
     "Name": "Hired Bodyguard",
     "Cost": "[Double]",
@@ -3906,7 +3906,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "skaven",
+    "Warband": "Skaven",
     "Type": "Ability",
     "Name": "Unleashed Warp-fury",
     "Cost": "[Double]",
@@ -3917,7 +3917,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "skaven",
+    "Warband": "Skaven",
     "Type": "Ability",
     "Name": "Crushing Charge",
     "Cost": "[Triple]",
@@ -3928,7 +3928,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "skaven",
+    "Warband": "Skaven",
     "Type": "Ability",
     "Name": "Poisonous Fumes",
     "Cost": "[Triple]",
@@ -3939,7 +3939,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "skaven",
+    "Warband": "Skaven",
     "Type": "Ability",
     "Name": "Expend Warpstone Spark Canister",
     "Cost": "[Quad]",
@@ -3950,7 +3950,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "slaves-to-darkness",
+    "Warband": "Slaves to Darkness",
     "Type": "Ability",
     "Name": "Imbued with Dark Power",
     "Cost": "[Double]",
@@ -3961,7 +3961,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "slaves-to-darkness",
+    "Warband": "Slaves to Darkness",
     "Type": "Ability",
     "Name": "Throw Javelin",
     "Cost": "[Double]",
@@ -3972,7 +3972,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "slaves-to-darkness",
+    "Warband": "Slaves to Darkness",
     "Type": "Ability",
     "Name": "Shield Ram",
     "Cost": "[Double]",
@@ -3983,7 +3983,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "slaves-to-darkness",
+    "Warband": "Slaves to Darkness",
     "Type": "Ability",
     "Name": "Unleashed Savagery",
     "Cost": "[Double]",
@@ -3994,7 +3994,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "slaves-to-darkness",
+    "Warband": "Slaves to Darkness",
     "Type": "Ability",
     "Name": "Trampling Hooves",
     "Cost": "[Triple]",
@@ -4005,7 +4005,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "slaves-to-darkness",
+    "Warband": "Slaves to Darkness",
     "Type": "Ability",
     "Name": "Lead the Slaughter",
     "Cost": "[Quad]",
@@ -4016,7 +4016,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Blades Of Khorne: Daemons",
+    "Warband": "Blades of Khorne: Daemons",
     "Type": "Ability",
     "Name": "Blood for the Blood God",
     "Cost": "[Double]",
@@ -4027,7 +4027,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Blades Of Khorne: Daemons",
+    "Warband": "Blades of Khorne: Daemons",
     "Type": "Ability",
     "Name": "Decapitating Strike",
     "Cost": "[Double]",
@@ -4038,7 +4038,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Blades Of Khorne: Daemons",
+    "Warband": "Blades of Khorne: Daemons",
     "Type": "Ability",
     "Name": "Hungry for Flesh",
     "Cost": "[Double]",
@@ -4049,7 +4049,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Blades Of Khorne: Daemons",
+    "Warband": "Blades of Khorne: Daemons",
     "Type": "Ability",
     "Name": "Locus of Fury",
     "Cost": "[Triple]",
@@ -4060,7 +4060,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Blades Of Khorne: Daemons",
+    "Warband": "Blades of Khorne: Daemons",
     "Type": "Ability",
     "Name": "Murderous Charge",
     "Cost": "[Triple]",
@@ -4071,7 +4071,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Blades Of Khorne: Daemons",
+    "Warband": "Blades of Khorne: Daemons",
     "Type": "Ability",
     "Name": "Burning Roar",
     "Cost": "[Quad]",
@@ -4341,7 +4341,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Hunters of Huanchi",
+    "Warband": "Seraphon: Hunters of Huanchi",
     "Type": "Battle Trait",
     "Name": "Hidden Hunters",
     "Cost": "",
@@ -4363,7 +4363,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Khainite Shadowstalkers",
+    "Warband": "Daughters of Khaine: Khainite Shadowstalkers",
     "Type": "Battle Trait",
     "Name": "Swarming Shadows",
     "Cost": "",
@@ -4407,7 +4407,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Stormcast Eternals Questors Soulsworn",
+    "Warband": "Stormcast Eternals: Questor Soulsworn",
     "Type": "Battle Trait",
     "Name": "Heroes Without Limits",
     "Cost": "",
@@ -4440,7 +4440,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Twistweald",
+    "Warband": "Sylvaneth: Twistweald",
     "Type": "Battle Trait",
     "Name": "Ravaged by Corruption",
     "Cost": "",
@@ -4451,7 +4451,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Wildercorps Hunters",
+    "Warband": "Cities of Sigmar: Wildercorps Hunters",
     "Type": "Battle Trait",
     "Name": "Point Blank Volley",
     "Cost": "",
@@ -4462,7 +4462,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Vulkyn Flameseekers",
+    "Warband": "Fyreslayers: Vulkyn Flameseekers",
     "Type": "Battle Trait",
     "Name": "Berserker () runemark",
     "Cost": "",
@@ -4473,7 +4473,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Ydrilan Riverblades",
+    "Warband": "Lumineth Realm-lords: Ydrilan Riverblades",
     "Type": "Battle Trait",
     "Name": "The River Winds Its Way",
     "Cost": "",
@@ -4528,7 +4528,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Chaos Legionnaires",
+    "Warband": "Slaves to Darkness: Chaos Legionnaires",
     "Type": "Battle Trait",
     "Name": "Master Manipulators",
     "Cost": "",
@@ -4539,7 +4539,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Claws of Karanak",
+    "Warband": "Blades of Khorne: Claws of Karanak",
     "Type": "Battle Trait",
     "Name": "No Claw Unbloodied",
     "Cost": "",
@@ -4550,7 +4550,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Corvus Cabal",
+    "Warband": "Slaves to Darkness: Corvus Cabal",
     "Type": "Battle Trait",
     "Name": "Plunging Killers",
     "Cost": "",
@@ -4561,7 +4561,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Cypher Lords",
+    "Warband": "Slaves to Darkness: Cypher Lords",
     "Type": "Battle Trait",
     "Name": "Matchless Acrobats",
     "Cost": "",
@@ -4594,7 +4594,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Darkoath Savagers",
+    "Warband": "Slaves to Darkness: Darkoath Savagers",
     "Type": "Battle Trait",
     "Name": "Seeking Glory",
     "Cost": "",
@@ -4627,7 +4627,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Horns of Hashut",
+    "Warband": "Slaves to Darkness: The Horns of Hashut",
     "Type": "Battle Trait",
     "Name": "A Realm of Fire and Ash",
     "Cost": "",
@@ -4638,7 +4638,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Iron Golems",
+    "Warband": "Slaves to Darkness: Iron Golem",
     "Type": "Battle Trait",
     "Name": "We Make War",
     "Cost": "",
@@ -4671,7 +4671,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Rotmire Creed",
+    "Warband": "Maggotkin of Nurgle: Rotmire Creed",
     "Type": "Battle Trait",
     "Name": "Waiting for the Lord Leech",
     "Cost": "",
@@ -4682,7 +4682,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Scions of the Flame",
+    "Warband": "Slaves to Darkness: Scions of the Flame",
     "Type": "Battle Trait",
     "Name": "Seared Wounds",
     "Cost": "",
@@ -4715,7 +4715,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Spire Tyrants",
+    "Warband": "Slaves to Darkness: Spire Tyrants",
     "Type": "Battle Trait",
     "Name": "Entertain Me!",
     "Cost": "",
@@ -4726,7 +4726,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Splintered Fang",
+    "Warband": "Slaves to Darkness: Splintered Fang",
     "Type": "Battle Trait",
     "Name": "Weapons Dripping with Poison",
     "Cost": "",
@@ -4737,7 +4737,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Tarantulos Brood",
+    "Warband": "Slaves to Darkness: Tarantulos Brood",
     "Type": "Battle Trait",
     "Name": "Eightfold Allies",
     "Cost": "",
@@ -4748,7 +4748,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "The Jade Obelisk",
+    "Warband": "Disciples of Tzeentch: Jade Obelisk",
     "Type": "Battle Trait",
     "Name": "Blessings of the Speaker",
     "Cost": "",
@@ -4759,7 +4759,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "The Unmade",
+    "Warband": "Slaves to Darkness: The Unmade",
     "Type": "Battle Trait",
     "Name": "Shared Bliss",
     "Cost": "",
@@ -4770,7 +4770,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Untamed Beasts",
+    "Warband": "Slaves to Darkness: Untamed Beasts",
     "Type": "Battle Trait",
     "Name": "Worthy Prey",
     "Cost": "",
@@ -4792,7 +4792,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Askurgan Trueblades",
+    "Warband": "Soulblight Gravelords: Askurgan Trueblades",
     "Type": "Battle Trait",
     "Name": "Worthy Draught",
     "Cost": "",
@@ -4803,7 +4803,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Fleash-eater Courts",
+    "Warband": "Flesh-eater Courts",
     "Type": "Battle Trait",
     "Name": "Form a Lance",
     "Cost": "",
@@ -4836,7 +4836,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Pyregheists",
+    "Warband": "Nighthaunt: Pyregheists",
     "Type": "Battle Trait",
     "Name": "Pyres of Victory",
     "Cost": "",
@@ -4847,7 +4847,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Royal Beastflayers",
+    "Warband": "Flesh-eater Courts: Royal Beastflayers",
     "Type": "Battle Trait",
     "Name": "The Hounds Bay",
     "Cost": "",
@@ -4869,7 +4869,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Teratic Cohort",
+    "Warband": "Ossiarch Bonereapers: Teratic Cohort",
     "Type": "Battle Trait",
     "Name": "Predatory Outriders",
     "Cost": "",
@@ -4913,7 +4913,7 @@
   },
   {
     "Grand Alliance": "Destruction",
-    "Warband": "Gorger Mawpack",
+    "Warband": "Ogor Mawtribes: Gorger Mawpack",
     "Type": "Battle Trait",
     "Name": "Ravenous Gorging",
     "Cost": "",
@@ -4946,7 +4946,7 @@
   },
   {
     "Grand Alliance": "Destruction",
-    "Warband": "Kruleboyz Monsta-Killaz",
+    "Warband": "Kruleboyz: Monsta-killaz",
     "Type": "Battle Trait",
     "Name": "'Orrible Trap",
     "Cost": "",
@@ -5868,7 +5868,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Cities Of Sigmar Castelite Hosts",
+    "Warband": "Cities of Sigmar: Castelite Hosts",
     "Type": "Greater Artefact",
     "Name": "Lucky Coin",
     "Cost": "",
@@ -5880,7 +5880,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Cities Of Sigmar Castelite Hosts",
+    "Warband": "Cities of Sigmar: Castelite Hosts",
     "Type": "Greater Artefact",
     "Name": "Sign of the Great Wheel",
     "Cost": "",
@@ -5892,7 +5892,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Cities Of Sigmar Castelite Hosts",
+    "Warband": "Cities of Sigmar: Castelite Hosts",
     "Type": "Greater Artefact",
     "Name": "Warforged Blade",
     "Cost": "",
@@ -5904,7 +5904,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Cities Of Sigmar Castelite Hosts",
+    "Warband": "Cities of Sigmar: Castelite Hosts",
     "Type": "Greater Artefact",
     "Name": "Whisperblade Token",
     "Cost": "",
@@ -5916,7 +5916,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Cities Of Sigmar Castelite Hosts",
+    "Warband": "Cities of Sigmar: Castelite Hosts",
     "Type": "Greater Artefact",
     "Name": "Gargoylian Ally",
     "Cost": "",
@@ -5928,7 +5928,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Cities Of Sigmar Castelite Hosts",
+    "Warband": "Cities of Sigmar: Castelite Hosts",
     "Type": "Greater Artefact",
     "Name": "Castelite Fragment",
     "Cost": "",
@@ -6072,7 +6072,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Stormcast Eternals Questor Soulsworn",
+    "Warband": "Stormcast Eternals: Questor Soulsworn",
     "Type": "Lesser Artefact",
     "Name": "No Deeds To Be Done",
     "Cost": "11-16",
@@ -6084,7 +6084,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Stormcast Eternals Questor Soulsworn",
+    "Warband": "Stormcast Eternals: Questor Soulsworn",
     "Type": "Lesser Artefact",
     "Name": "Slain Fiend",
     "Cost": "21-26",
@@ -6096,7 +6096,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Stormcast Eternals Questor Soulsworn",
+    "Warband": "Stormcast Eternals: Questor Soulsworn",
     "Type": "Lesser Artefact",
     "Name": "Mirror of Moments Past",
     "Cost": "31-33",
@@ -6108,7 +6108,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Stormcast Eternals Questor Soulsworn",
+    "Warband": "Stormcast Eternals: Questor Soulsworn",
     "Type": "Lesser Artefact",
     "Name": "Templar's Charm",
     "Cost": "34-36",
@@ -6120,7 +6120,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Stormcast Eternals Questor Soulsworn",
+    "Warband": "Stormcast Eternals: Questor Soulsworn",
     "Type": "Lesser Artefact",
     "Name": "Lightning Arc Icon",
     "Cost": "41-43",
@@ -6132,7 +6132,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Stormcast Eternals Questor Soulsworn",
+    "Warband": "Stormcast Eternals: Questor Soulsworn",
     "Type": "Lesser Artefact",
     "Name": "Plume of The Raptor",
     "Cost": "44-46",
@@ -6144,7 +6144,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Stormcast Eternals Questor Soulsworn",
+    "Warband": "Stormcast Eternals: Questor Soulsworn",
     "Type": "Lesser Artefact",
     "Name": "Glorious Declaration",
     "Cost": "51-53",
@@ -6156,7 +6156,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Stormcast Eternals Questor Soulsworn",
+    "Warband": "Stormcast Eternals: Questor Soulsworn",
     "Type": "Lesser Artefact",
     "Name": "Dagger of The Final Promise",
     "Cost": "54-56",
@@ -6168,7 +6168,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Stormcast Eternals Questor Soulsworn",
+    "Warband": "Stormcast Eternals: Questor Soulsworn",
     "Type": "Lesser Artefact",
     "Name": "The Maker's Brand",
     "Cost": "61-62",
@@ -6180,7 +6180,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Stormcast Eternals Questor Soulsworn",
+    "Warband": "Stormcast Eternals: Questor Soulsworn",
     "Type": "Lesser Artefact",
     "Name": "Meteoric Charm",
     "Cost": "63-64",
@@ -6192,7 +6192,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Stormcast Eternals Questor Soulsworn",
+    "Warband": "Stormcast Eternals: Questor Soulsworn",
     "Type": "Lesser Artefact",
     "Name": "Lucky Find",
     "Cost": "65-66",
@@ -6204,7 +6204,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Hunters Of Huanchi",
+    "Warband": "Seraphon: Hunters of Huanchi",
     "Type": "Greater Artefact",
     "Name": "Totem of Huanchi",
     "Cost": "",
@@ -6216,7 +6216,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Hunters Of Huanchi",
+    "Warband": "Seraphon: Hunters of Huanchi",
     "Type": "Greater Artefact",
     "Name": "Mask of Sotek",
     "Cost": "",
@@ -6228,7 +6228,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Hunters Of Huanchi",
+    "Warband": "Seraphon: Hunters of Huanchi",
     "Type": "Greater Artefact",
     "Name": "Blazing lcon of Chotec",
     "Cost": "",
@@ -6240,7 +6240,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Hunters Of Huanchi",
+    "Warband": "Seraphon: Hunters of Huanchi",
     "Type": "Greater Artefact",
     "Name": "Feathered Cloak",
     "Cost": "",
@@ -6252,7 +6252,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Hunters Of Huanchi",
+    "Warband": "Seraphon: Hunters of Huanchi",
     "Type": "Greater Artefact",
     "Name": "The Teeth of Itzl",
     "Cost": "",
@@ -6264,7 +6264,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Hunters Of Huanchi",
+    "Warband": "Seraphon: Hunters of Huanchi",
     "Type": "Greater Artefact",
     "Name": "Shield of Talaxis",
     "Cost": "",
@@ -6276,7 +6276,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Hunters Of Huanchi",
+    "Warband": "Seraphon: Hunters of Huanchi",
     "Type": "Heroic Trait",
     "Name": "The Perfect Hunter",
     "Cost": "",
@@ -6288,7 +6288,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Hunters Of Huanchi",
+    "Warband": "Seraphon: Hunters of Huanchi",
     "Type": "Heroic Trait",
     "Name": "Consummate Camouflage",
     "Cost": "",
@@ -6300,7 +6300,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Hunters Of Huanchi",
+    "Warband": "Seraphon: Hunters of Huanchi",
     "Type": "Heroic Trait",
     "Name": "Coalesced Champion",
     "Cost": "",
@@ -6312,7 +6312,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Hunters Of Huanchi",
+    "Warband": "Seraphon: Hunters of Huanchi",
     "Type": "Heroic Trait",
     "Name": "Cold-blooded Stalker",
     "Cost": "",
@@ -6324,7 +6324,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Hunters Of Huanchi",
+    "Warband": "Seraphon: Hunters of Huanchi",
     "Type": "Heroic Trait",
     "Name": "Withering Toxins",
     "Cost": "",
@@ -6336,7 +6336,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Hunters Of Huanchi",
+    "Warband": "Seraphon: Hunters of Huanchi",
     "Type": "Heroic Trait",
     "Name": "Seventh Sense",
     "Cost": "",
@@ -6348,7 +6348,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Hunters Of Huanchi",
+    "Warband": "Seraphon: Hunters of Huanchi",
     "Type": "Lesser Artefact",
     "Name": "Return Empty-Handed",
     "Cost": "11-16",
@@ -6360,7 +6360,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Hunters Of Huanchi",
+    "Warband": "Seraphon: Hunters of Huanchi",
     "Type": "Lesser Artefact",
     "Name": "Meagre Pickings",
     "Cost": "21-26",
@@ -6372,7 +6372,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Hunters Of Huanchi",
+    "Warband": "Seraphon: Hunters of Huanchi",
     "Type": "Lesser Artefact",
     "Name": "Celestite Sigil",
     "Cost": "31-33",
@@ -6384,7 +6384,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Hunters Of Huanchi",
+    "Warband": "Seraphon: Hunters of Huanchi",
     "Type": "Lesser Artefact",
     "Name": "Kraka-tikki Grubs",
     "Cost": "34-36",
@@ -6396,7 +6396,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Hunters Of Huanchi",
+    "Warband": "Seraphon: Hunters of Huanchi",
     "Type": "Lesser Artefact",
     "Name": "Screaming Scar-toad",
     "Cost": "41-43",
@@ -6408,7 +6408,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Hunters Of Huanchi",
+    "Warband": "Seraphon: Hunters of Huanchi",
     "Type": "Lesser Artefact",
     "Name": "Shrunken Head",
     "Cost": "44-46",
@@ -6420,7 +6420,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Hunters Of Huanchi",
+    "Warband": "Seraphon: Hunters of Huanchi",
     "Type": "Lesser Artefact",
     "Name": "Charged Bolas",
     "Cost": "51-53",
@@ -6432,7 +6432,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Hunters Of Huanchi",
+    "Warband": "Seraphon: Hunters of Huanchi",
     "Type": "Lesser Artefact",
     "Name": "Scourfang H1ve",
     "Cost": "54-56",
@@ -6444,7 +6444,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Hunters Of Huanchi",
+    "Warband": "Seraphon: Hunters of Huanchi",
     "Type": "Lesser Artefact",
     "Name": "Spawn Of The Gnarlwood",
     "Cost": "61-62",
@@ -6456,7 +6456,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Hunters Of Huanchi",
+    "Warband": "Seraphon: Hunters of Huanchi",
     "Type": "Lesser Artefact",
     "Name": "Star-Sign Brand",
     "Cost": "63-64",
@@ -6468,7 +6468,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Hunters Of Huanchi",
+    "Warband": "Seraphon: Hunters of Huanchi",
     "Type": "Lesser Artefact",
     "Name": "Prize Of Talaxis",
     "Cost": "65-66",
@@ -6480,7 +6480,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Wildercorps Hunters",
+    "Warband": "Cities of Sigmar: Wildercorps Hunters",
     "Type": "Heroic Trait",
     "Name": "Leads from the Front",
     "Cost": "",
@@ -6492,7 +6492,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Wildercorps Hunters",
+    "Warband": "Cities of Sigmar: Wildercorps Hunters",
     "Type": "Heroic Trait",
     "Name": "Can't Keep 'Em Down",
     "Cost": "",
@@ -6504,7 +6504,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Wildercorps Hunters",
+    "Warband": "Cities of Sigmar: Wildercorps Hunters",
     "Type": "Heroic Trait",
     "Name": "Seen It All",
     "Cost": "",
@@ -6516,7 +6516,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Wildercorps Hunters",
+    "Warband": "Cities of Sigmar: Wildercorps Hunters",
     "Type": "Heroic Trait",
     "Name": "Survivalist",
     "Cost": "",
@@ -6528,7 +6528,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Wildercorps Hunters",
+    "Warband": "Cities of Sigmar: Wildercorps Hunters",
     "Type": "Heroic Trait",
     "Name": "Trailhound's Best Friend",
     "Cost": "",
@@ -6540,7 +6540,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Wildercorps Hunters",
+    "Warband": "Cities of Sigmar: Wildercorps Hunters",
     "Type": "Heroic Trait",
     "Name": "Untarished Spirit",
     "Cost": "",
@@ -6552,7 +6552,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Wildercorps Hunters",
+    "Warband": "Cities of Sigmar: Wildercorps Hunters",
     "Type": "Lesser Artefact",
     "Name": "Cold Trail",
     "Cost": "11-16",
@@ -6564,7 +6564,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Wildercorps Hunters",
+    "Warband": "Cities of Sigmar: Wildercorps Hunters",
     "Type": "Lesser Artefact",
     "Name": "Useful Find",
     "Cost": "21-26",
@@ -6576,7 +6576,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Wildercorps Hunters",
+    "Warband": "Cities of Sigmar: Wildercorps Hunters",
     "Type": "Lesser Artefact",
     "Name": "Promising Location",
     "Cost": "31-33",
@@ -6588,7 +6588,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Wildercorps Hunters",
+    "Warband": "Cities of Sigmar: Wildercorps Hunters",
     "Type": "Lesser Artefact",
     "Name": "Choke Point",
     "Cost": "34-36",
@@ -6600,7 +6600,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Wildercorps Hunters",
+    "Warband": "Cities of Sigmar: Wildercorps Hunters",
     "Type": "Lesser Artefact",
     "Name": "Stingshrubs",
     "Cost": "41-43",
@@ -6612,7 +6612,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Wildercorps Hunters",
+    "Warband": "Cities of Sigmar: Wildercorps Hunters",
     "Type": "Lesser Artefact",
     "Name": "Vital Stream",
     "Cost": "44-46",
@@ -6624,7 +6624,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Wildercorps Hunters",
+    "Warband": "Cities of Sigmar: Wildercorps Hunters",
     "Type": "Lesser Artefact",
     "Name": "Safer Path",
     "Cost": "51-53",
@@ -6636,7 +6636,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Wildercorps Hunters",
+    "Warband": "Cities of Sigmar: Wildercorps Hunters",
     "Type": "Lesser Artefact",
     "Name": "Gristlefruit",
     "Cost": "54-56",
@@ -6648,7 +6648,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Wildercorps Hunters",
+    "Warband": "Cities of Sigmar: Wildercorps Hunters",
     "Type": "Lesser Artefact",
     "Name": "Trailhound Treats",
     "Cost": "61-62",
@@ -6660,7 +6660,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Wildercorps Hunters",
+    "Warband": "Cities of Sigmar: Wildercorps Hunters",
     "Type": "Lesser Artefact",
     "Name": "Erstwhile Companion",
     "Cost": "63-64",
@@ -6672,7 +6672,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Wildercorps Hunters",
+    "Warband": "Cities of Sigmar: Wildercorps Hunters",
     "Type": "Lesser Artefact",
     "Name": "Unlucky Hero",
     "Cost": "65-66",
@@ -6684,7 +6684,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Guardians Of The Scale",
+    "Warband": "Guardians of the Scale",
     "Type": "Heroic Trait",
     "Name": "Fire-heart",
     "Cost": "",
@@ -6696,7 +6696,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Guardians Of The Scale",
+    "Warband": "Guardians of the Scale",
     "Type": "Heroic Trait",
     "Name": "Ashen Lord",
     "Cost": "",
@@ -6708,7 +6708,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Guardians Of The Scale",
+    "Warband": "Guardians of the Scale",
     "Type": "Heroic Trait",
     "Name": "As Old As Stone",
     "Cost": "",
@@ -6720,7 +6720,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Guardians Of The Scale",
+    "Warband": "Guardians of the Scale",
     "Type": "Heroic Trait",
     "Name": "Firm-footed",
     "Cost": "",
@@ -6732,7 +6732,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Guardians Of The Scale",
+    "Warband": "Guardians of the Scale",
     "Type": "Heroic Trait",
     "Name": "Blazing Fists",
     "Cost": "",
@@ -6744,7 +6744,7 @@
   },
   {
     "Grand Alliance": "Order",
-    "Warband": "Guardians Of The Scale",
+    "Warband": "Guardians of the Scale",
     "Type": "Heroic Trait",
     "Name": "Aspect of Grimnir",
     "Cost": "",
@@ -6756,7 +6756,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Royal Beastflayers",
+    "Warband": "Flesh-eater Courts: Royal Beastflayers",
     "Type": "Greater Artefact",
     "Name": "The Bone of Chivalry",
     "Cost": "",
@@ -6768,7 +6768,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Royal Beastflayers",
+    "Warband": "Flesh-eater Courts: Royal Beastflayers",
     "Type": "Greater Artefact",
     "Name": "Horn of Wild Echoes",
     "Cost": "",
@@ -6780,7 +6780,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Royal Beastflayers",
+    "Warband": "Flesh-eater Courts: Royal Beastflayers",
     "Type": "Greater Artefact",
     "Name": "Necklace of Innard Strength",
     "Cost": "",
@@ -6792,7 +6792,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Royal Beastflayers",
+    "Warband": "Flesh-eater Courts: Royal Beastflayers",
     "Type": "Greater Artefact",
     "Name": "The Graven Shroud",
     "Cost": "",
@@ -6804,7 +6804,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Royal Beastflayers",
+    "Warband": "Flesh-eater Courts: Royal Beastflayers",
     "Type": "Greater Artefact",
     "Name": "The Bones of Saint Giblet",
     "Cost": "",
@@ -6816,7 +6816,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Royal Beastflayers",
+    "Warband": "Flesh-eater Courts: Royal Beastflayers",
     "Type": "Greater Artefact",
     "Name": "Helm of Baron Sinhew",
     "Cost": "",
@@ -6828,7 +6828,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Royal Beastflayers",
+    "Warband": "Flesh-eater Courts: Royal Beastflayers",
     "Type": "Lesser Artefact",
     "Name": "Return Empty-Handed",
     "Cost": "11-16",
@@ -6840,7 +6840,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Royal Beastflayers",
+    "Warband": "Flesh-eater Courts: Royal Beastflayers",
     "Type": "Lesser Artefact",
     "Name": "Meagre Pickings",
     "Cost": "21-26",
@@ -6852,7 +6852,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Royal Beastflayers",
+    "Warband": "Flesh-eater Courts: Royal Beastflayers",
     "Type": "Lesser Artefact",
     "Name": "Grisly Horn Of The Hunt",
     "Cost": "31-33",
@@ -6864,7 +6864,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Royal Beastflayers",
+    "Warband": "Flesh-eater Courts: Royal Beastflayers",
     "Type": "Lesser Artefact",
     "Name": "Pungent Healing Potion",
     "Cost": "34-36",
@@ -6876,7 +6876,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Royal Beastflayers",
+    "Warband": "Flesh-eater Courts: Royal Beastflayers",
     "Type": "Lesser Artefact",
     "Name": "Squishy Orb 0f Wisdom",
     "Cost": "41-43",
@@ -6888,7 +6888,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Royal Beastflayers",
+    "Warband": "Flesh-eater Courts: Royal Beastflayers",
     "Type": "Lesser Artefact",
     "Name": "Sacred Longblade",
     "Cost": "44-46",
@@ -6900,7 +6900,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Royal Beastflayers",
+    "Warband": "Flesh-eater Courts: Royal Beastflayers",
     "Type": "Lesser Artefact",
     "Name": "Protective Salve",
     "Cost": "51-53",
@@ -6912,7 +6912,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Royal Beastflayers",
+    "Warband": "Flesh-eater Courts: Royal Beastflayers",
     "Type": "Lesser Artefact",
     "Name": "Cape of Heroism",
     "Cost": "54-56",
@@ -6924,7 +6924,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Royal Beastflayers",
+    "Warband": "Flesh-eater Courts: Royal Beastflayers",
     "Type": "Lesser Artefact",
     "Name": "Holy Lance",
     "Cost": "61-62",
@@ -6936,7 +6936,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Royal Beastflayers",
+    "Warband": "Flesh-eater Courts: Royal Beastflayers",
     "Type": "Lesser Artefact",
     "Name": "Helm Of The Righteous",
     "Cost": "63-64",
@@ -6948,7 +6948,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Royal Beastflayers",
+    "Warband": "Flesh-eater Courts: Royal Beastflayers",
     "Type": "Lesser Artefact",
     "Name": "Lucky Find",
     "Cost": "65-66",
@@ -7032,7 +7032,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Pyregeists",
+    "Warband": "Nighthaunt: Pyregheists",
     "Type": "Heroic Trait",
     "Name": "Burning Hatred",
     "Cost": "",
@@ -7044,7 +7044,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Pyregeists",
+    "Warband": "Nighthaunt: Pyregheists",
     "Type": "Heroic Trait",
     "Name": "Drawn to Death",
     "Cost": "",
@@ -7056,7 +7056,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Pyregeists",
+    "Warband": "Nighthaunt: Pyregheists",
     "Type": "Heroic Trait",
     "Name": "Fervent Firestarter",
     "Cost": "",
@@ -7068,7 +7068,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Pyregeists",
+    "Warband": "Nighthaunt: Pyregheists",
     "Type": "Heroic Trait",
     "Name": "Master of Torment",
     "Cost": "",
@@ -7080,7 +7080,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Pyregeists",
+    "Warband": "Nighthaunt: Pyregheists",
     "Type": "Heroic Trait",
     "Name": "Howling Conflagration",
     "Cost": "",
@@ -7092,7 +7092,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Pyregeists",
+    "Warband": "Nighthaunt: Pyregheists",
     "Type": "Heroic Trait",
     "Name": "Searing Spite",
     "Cost": "",
@@ -7104,7 +7104,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Askurgan Trueblades",
+    "Warband": "Soulblight Gravelords: Askurgan Trueblades",
     "Type": "Heroic Trait",
     "Name": "Disciple of the Scarlet Storm",
     "Cost": "",
@@ -7116,7 +7116,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Askurgan Trueblades",
+    "Warband": "Soulblight Gravelords: Askurgan Trueblades",
     "Type": "Heroic Trait",
     "Name": "Dance of the Sanguine Sabres",
     "Cost": "",
@@ -7128,7 +7128,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Askurgan Trueblades",
+    "Warband": "Soulblight Gravelords: Askurgan Trueblades",
     "Type": "Heroic Trait",
     "Name": "Acolyte of Immortal Gloom",
     "Cost": "",
@@ -7140,7 +7140,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Askurgan Trueblades",
+    "Warband": "Soulblight Gravelords: Askurgan Trueblades",
     "Type": "Heroic Trait",
     "Name": "Form of the Open Grave",
     "Cost": "",
@@ -7152,7 +7152,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Askurgan Trueblades",
+    "Warband": "Soulblight Gravelords: Askurgan Trueblades",
     "Type": "Heroic Trait",
     "Name": "Feast on Glory",
     "Cost": "",
@@ -7164,7 +7164,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Askurgan Trueblades",
+    "Warband": "Soulblight Gravelords: Askurgan Trueblades",
     "Type": "Heroic Trait",
     "Name": "Way of the Straining Fetters",
     "Cost": "",
@@ -7176,7 +7176,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Askurgan Trueblades",
+    "Warband": "Soulblight Gravelords: Askurgan Trueblades",
     "Type": "Lesser Artefact",
     "Name": "Return Empty-Handed",
     "Cost": "11-16",
@@ -7188,7 +7188,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Askurgan Trueblades",
+    "Warband": "Soulblight Gravelords: Askurgan Trueblades",
     "Type": "Lesser Artefact",
     "Name": "Meagre Pickings",
     "Cost": "21-26",
@@ -7200,7 +7200,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Askurgan Trueblades",
+    "Warband": "Soulblight Gravelords: Askurgan Trueblades",
     "Type": "Lesser Artefact",
     "Name": "Vials of Bestial Blood",
     "Cost": "31-33",
@@ -7212,7 +7212,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Askurgan Trueblades",
+    "Warband": "Soulblight Gravelords: Askurgan Trueblades",
     "Type": "Lesser Artefact",
     "Name": "Askurgan Incense",
     "Cost": "34-36",
@@ -7224,7 +7224,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Askurgan Trueblades",
+    "Warband": "Soulblight Gravelords: Askurgan Trueblades",
     "Type": "Lesser Artefact",
     "Name": "Grave—sand Amulet",
     "Cost": "41-43",
@@ -7236,7 +7236,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Askurgan Trueblades",
+    "Warband": "Soulblight Gravelords: Askurgan Trueblades",
     "Type": "Lesser Artefact",
     "Name": "Chiropteran Scriptures",
     "Cost": "44-46",
@@ -7248,7 +7248,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Askurgan Trueblades",
+    "Warband": "Soulblight Gravelords: Askurgan Trueblades",
     "Type": "Lesser Artefact",
     "Name": "Screeching Familiar",
     "Cost": "51-53",
@@ -7260,7 +7260,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Askurgan Trueblades",
+    "Warband": "Soulblight Gravelords: Askurgan Trueblades",
     "Type": "Lesser Artefact",
     "Name": "Coating of Beastblood",
     "Cost": "54-56",
@@ -7272,7 +7272,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Askurgan Trueblades",
+    "Warband": "Soulblight Gravelords: Askurgan Trueblades",
     "Type": "Lesser Artefact",
     "Name": "Living Whetstone",
     "Cost": "61-62",
@@ -7284,7 +7284,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Askurgan Trueblades",
+    "Warband": "Soulblight Gravelords: Askurgan Trueblades",
     "Type": "Lesser Artefact",
     "Name": "Rage—ward Charm",
     "Cost": "63-64",
@@ -7296,7 +7296,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Askurgan Trueblades",
+    "Warband": "Soulblight Gravelords: Askurgan Trueblades",
     "Type": "Lesser Artefact",
     "Name": "Ascetic Epiphany",
     "Cost": "65-66",
@@ -7308,7 +7308,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Teratic Cohort",
+    "Warband": "Ossiarch Bonereapers: Teratic Cohort",
     "Type": "Heroic Trait",
     "Name": "Crushing Trampler",
     "Cost": "",
@@ -7320,7 +7320,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Teratic Cohort",
+    "Warband": "Ossiarch Bonereapers: Teratic Cohort",
     "Type": "Heroic Trait",
     "Name": "Ossian Alpha",
     "Cost": "",
@@ -7332,7 +7332,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Teratic Cohort",
+    "Warband": "Ossiarch Bonereapers: Teratic Cohort",
     "Type": "Heroic Trait",
     "Name": "Primal Inciter",
     "Cost": "",
@@ -7344,7 +7344,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Teratic Cohort",
+    "Warband": "Ossiarch Bonereapers: Teratic Cohort",
     "Type": "Heroic Trait",
     "Name": "A Pale Rider",
     "Cost": "",
@@ -7356,7 +7356,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Teratic Cohort",
+    "Warband": "Ossiarch Bonereapers: Teratic Cohort",
     "Type": "Heroic Trait",
     "Name": "Predatory Aspect",
     "Cost": "",
@@ -7368,7 +7368,7 @@
   },
   {
     "Grand Alliance": "Death",
-    "Warband": "Teratic Cohort",
+    "Warband": "Ossiarch Bonereapers: Teratic Cohort",
     "Type": "Heroic Trait",
     "Name": "Lambent Gaze",
     "Cost": "",
@@ -7380,7 +7380,7 @@
   },
   {
     "Grand Alliance": "Destruction",
-    "Warband": "Kruleboyz Monsta Killaz",
+    "Warband": "Kruleboyz: Monsta-killaz",
     "Type": "Greater Artefact",
     "Name": "Eye-biter Ash",
     "Cost": "",
@@ -7392,7 +7392,7 @@
   },
   {
     "Grand Alliance": "Destruction",
-    "Warband": "Kruleboyz Monsta Killaz",
+    "Warband": "Kruleboyz: Monsta-killaz",
     "Type": "Greater Artefact",
     "Name": "Mork's Murky Eye",
     "Cost": "",
@@ -7404,7 +7404,7 @@
   },
   {
     "Grand Alliance": "Destruction",
-    "Warband": "Kruleboyz Monsta Killaz",
+    "Warband": "Kruleboyz: Monsta-killaz",
     "Type": "Greater Artefact",
     "Name": "Swampgobble Brew",
     "Cost": "",
@@ -7416,7 +7416,7 @@
   },
   {
     "Grand Alliance": "Destruction",
-    "Warband": "Kruleboyz Monsta Killaz",
+    "Warband": "Kruleboyz: Monsta-killaz",
     "Type": "Greater Artefact",
     "Name": "Spiker Seeds",
     "Cost": "",
@@ -7428,7 +7428,7 @@
   },
   {
     "Grand Alliance": "Destruction",
-    "Warband": "Kruleboyz Monsta Killaz",
+    "Warband": "Kruleboyz: Monsta-killaz",
     "Type": "Greater Artefact",
     "Name": "Throttlevine Loops",
     "Cost": "",
@@ -7440,7 +7440,7 @@
   },
   {
     "Grand Alliance": "Destruction",
-    "Warband": "Kruleboyz Monsta Killaz",
+    "Warband": "Kruleboyz: Monsta-killaz",
     "Type": "Greater Artefact",
     "Name": "Stabdagga",
     "Cost": "",
@@ -7452,7 +7452,7 @@
   },
   {
     "Grand Alliance": "Destruction",
-    "Warband": "Kruleboyz Monsta Killaz",
+    "Warband": "Kruleboyz: Monsta-killaz",
     "Type": "Heroic Trait",
     "Name": "A Nasty Piece of Work",
     "Cost": "",
@@ -7464,7 +7464,7 @@
   },
   {
     "Grand Alliance": "Destruction",
-    "Warband": "Kruleboyz Monsta Killaz",
+    "Warband": "Kruleboyz: Monsta-killaz",
     "Type": "Heroic Trait",
     "Name": "Unrepentant Git",
     "Cost": "",
@@ -7476,7 +7476,7 @@
   },
   {
     "Grand Alliance": "Destruction",
-    "Warband": "Kruleboyz Monsta Killaz",
+    "Warband": "Kruleboyz: Monsta-killaz",
     "Type": "Heroic Trait",
     "Name": "Egomaniak",
     "Cost": "",
@@ -7488,7 +7488,7 @@
   },
   {
     "Grand Alliance": "Destruction",
-    "Warband": "Kruleboyz Monsta Killaz",
+    "Warband": "Kruleboyz: Monsta-killaz",
     "Type": "Heroic Trait",
     "Name": "Sneaky Rat",
     "Cost": "",
@@ -7500,7 +7500,7 @@
   },
   {
     "Grand Alliance": "Destruction",
-    "Warband": "Kruleboyz Monsta Killaz",
+    "Warband": "Kruleboyz: Monsta-killaz",
     "Type": "Heroic Trait",
     "Name": "Supa Sneaky",
     "Cost": "",
@@ -7512,7 +7512,7 @@
   },
   {
     "Grand Alliance": "Destruction",
-    "Warband": "Kruleboyz Monsta Killaz",
+    "Warband": "Kruleboyz: Monsta-killaz",
     "Type": "Heroic Trait",
     "Name": "Beastkilla Boss",
     "Cost": "",
@@ -7524,7 +7524,7 @@
   },
   {
     "Grand Alliance": "Destruction",
-    "Warband": "Gorger Mawpack",
+    "Warband": "Ogor Mawtribes: Gorger Mawpack",
     "Type": "Greater Artefact",
     "Name": "Curse Binding",
     "Cost": "",
@@ -7536,7 +7536,7 @@
   },
   {
     "Grand Alliance": "Destruction",
-    "Warband": "Gorger Mawpack",
+    "Warband": "Ogor Mawtribes: Gorger Mawpack",
     "Type": "Greater Artefact",
     "Name": "Draketooth Axe",
     "Cost": "",
@@ -7548,7 +7548,7 @@
   },
   {
     "Grand Alliance": "Destruction",
-    "Warband": "Gorger Mawpack",
+    "Warband": "Ogor Mawtribes: Gorger Mawpack",
     "Type": "Greater Artefact",
     "Name": "Fanged Collar",
     "Cost": "",
@@ -7560,7 +7560,7 @@
   },
   {
     "Grand Alliance": "Destruction",
-    "Warband": "Gorger Mawpack",
+    "Warband": "Ogor Mawtribes: Gorger Mawpack",
     "Type": "Greater Artefact",
     "Name": "Foehide Cloak",
     "Cost": "",
@@ -7572,7 +7572,7 @@
   },
   {
     "Grand Alliance": "Destruction",
-    "Warband": "Gorger Mawpack",
+    "Warband": "Ogor Mawtribes: Gorger Mawpack",
     "Type": "Greater Artefact",
     "Name": "Gnarlhorn Talisman",
     "Cost": "",
@@ -7584,7 +7584,7 @@
   },
   {
     "Grand Alliance": "Destruction",
-    "Warband": "Gorger Mawpack",
+    "Warband": "Ogor Mawtribes: Gorger Mawpack",
     "Type": "Greater Artefact",
     "Name": "Tusk Crown",
     "Cost": "",
@@ -7596,7 +7596,7 @@
   },
   {
     "Grand Alliance": "Destruction",
-    "Warband": "Gorger Mawpack",
+    "Warband": "Ogor Mawtribes: Gorger Mawpack",
     "Type": "Heroic Trait",
     "Name": "Acidic Drool",
     "Cost": "",
@@ -7608,7 +7608,7 @@
   },
   {
     "Grand Alliance": "Destruction",
-    "Warband": "Gorger Mawpack",
+    "Warband": "Ogor Mawtribes: Gorger Mawpack",
     "Type": "Heroic Trait",
     "Name": "Bottomless Stomach",
     "Cost": "",
@@ -7620,7 +7620,7 @@
   },
   {
     "Grand Alliance": "Destruction",
-    "Warband": "Gorger Mawpack",
+    "Warband": "Ogor Mawtribes: Gorger Mawpack",
     "Type": "Heroic Trait",
     "Name": "Eye of the Storm",
     "Cost": "",
@@ -7632,7 +7632,7 @@
   },
   {
     "Grand Alliance": "Destruction",
-    "Warband": "Gorger Mawpack",
+    "Warband": "Ogor Mawtribes: Gorger Mawpack",
     "Type": "Heroic Trait",
     "Name": "Hollow Roar",
     "Cost": "",
@@ -7644,7 +7644,7 @@
   },
   {
     "Grand Alliance": "Destruction",
-    "Warband": "Gorger Mawpack",
+    "Warband": "Ogor Mawtribes: Gorger Mawpack",
     "Type": "Heroic Trait",
     "Name": "Overwhelming Hunger",
     "Cost": "",
@@ -7656,7 +7656,7 @@
   },
   {
     "Grand Alliance": "Destruction",
-    "Warband": "Gorger Mawpack",
+    "Warband": "Ogor Mawtribes: Gorger Mawpack",
     "Type": "Heroic Trait",
     "Name": "Unstoppable Charge",
     "Cost": "",
@@ -7668,7 +7668,7 @@
   },
   {
     "Grand Alliance": "Destruction",
-    "Warband": "Gorger Mawpack",
+    "Warband": "Ogor Mawtribes: Gorger Mawpack",
     "Type": "Lesser Artefact",
     "Name": "Return Empty-Bellied",
     "Cost": "11-16",
@@ -7680,7 +7680,7 @@
   },
   {
     "Grand Alliance": "Destruction",
-    "Warband": "Gorger Mawpack",
+    "Warband": "Ogor Mawtribes: Gorger Mawpack",
     "Type": "Lesser Artefact",
     "Name": "Half-Eaten Innards",
     "Cost": "21-26",
@@ -7692,7 +7692,7 @@
   },
   {
     "Grand Alliance": "Destruction",
-    "Warband": "Gorger Mawpack",
+    "Warband": "Ogor Mawtribes: Gorger Mawpack",
     "Type": "Lesser Artefact",
     "Name": "Bone Darts",
     "Cost": "31-33",
@@ -7704,7 +7704,7 @@
   },
   {
     "Grand Alliance": "Destruction",
-    "Warband": "Gorger Mawpack",
+    "Warband": "Ogor Mawtribes: Gorger Mawpack",
     "Type": "Lesser Artefact",
     "Name": "Scavenged Binding",
     "Cost": "34-36",
@@ -7716,7 +7716,7 @@
   },
   {
     "Grand Alliance": "Destruction",
-    "Warband": "Gorger Mawpack",
+    "Warband": "Ogor Mawtribes: Gorger Mawpack",
     "Type": "Lesser Artefact",
     "Name": "Waning Blessing",
     "Cost": "41-43",
@@ -7728,7 +7728,7 @@
   },
   {
     "Grand Alliance": "Destruction",
-    "Warband": "Gorger Mawpack",
+    "Warband": "Ogor Mawtribes: Gorger Mawpack",
     "Type": "Lesser Artefact",
     "Name": "Extra Teeth",
     "Cost": "44-46",
@@ -7740,7 +7740,7 @@
   },
   {
     "Grand Alliance": "Destruction",
-    "Warband": "Gorger Mawpack",
+    "Warband": "Ogor Mawtribes: Gorger Mawpack",
     "Type": "Lesser Artefact",
     "Name": "Smouldering Heart",
     "Cost": "51-53",
@@ -7752,7 +7752,7 @@
   },
   {
     "Grand Alliance": "Destruction",
-    "Warband": "Gorger Mawpack",
+    "Warband": "Ogor Mawtribes: Gorger Mawpack",
     "Type": "Lesser Artefact",
     "Name": "Sparking Relic",
     "Cost": "54-56",
@@ -7764,7 +7764,7 @@
   },
   {
     "Grand Alliance": "Destruction",
-    "Warband": "Gorger Mawpack",
+    "Warband": "Ogor Mawtribes: Gorger Mawpack",
     "Type": "Lesser Artefact",
     "Name": "Brace Of Zephyrfowl",
     "Cost": "61-62",
@@ -7776,7 +7776,7 @@
   },
   {
     "Grand Alliance": "Destruction",
-    "Warband": "Gorger Mawpack",
+    "Warband": "Ogor Mawtribes: Gorger Mawpack",
     "Type": "Lesser Artefact",
     "Name": "Mark Of The Gulping God",
     "Cost": "63-64",
@@ -7788,7 +7788,7 @@
   },
   {
     "Grand Alliance": "Destruction",
-    "Warband": "Gorger Mawpack",
+    "Warband": "Ogor Mawtribes: Gorger Mawpack",
     "Type": "Lesser Artefact",
     "Name": "Something Crunchy",
     "Cost": "65-66",
@@ -7800,7 +7800,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Rotmire Creed",
+    "Warband": "Maggotkin of Nurgle: Rotmire Creed",
     "Type": "Heroic Trait",
     "Name": "Festerous Stench",
     "Cost": "",
@@ -7812,7 +7812,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Rotmire Creed",
+    "Warband": "Maggotkin of Nurgle: Rotmire Creed",
     "Type": "Heroic Trait",
     "Name": "Leeches o' Lurgy",
     "Cost": "",
@@ -7824,7 +7824,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Rotmire Creed",
+    "Warband": "Maggotkin of Nurgle: Rotmire Creed",
     "Type": "Heroic Trait",
     "Name": "Mucoid Wings",
     "Cost": "",
@@ -7836,7 +7836,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Rotmire Creed",
+    "Warband": "Maggotkin of Nurgle: Rotmire Creed",
     "Type": "Heroic Trait",
     "Name": "Bilespurter",
     "Cost": "",
@@ -7848,7 +7848,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Rotmire Creed",
+    "Warband": "Maggotkin of Nurgle: Rotmire Creed",
     "Type": "Heroic Trait",
     "Name": "Master Alchemist",
     "Cost": "",
@@ -7860,7 +7860,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Rotmire Creed",
+    "Warband": "Maggotkin of Nurgle: Rotmire Creed",
     "Type": "Heroic Trait",
     "Name": "Grim Harvester",
     "Cost": "",
@@ -7872,7 +7872,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Rotmire Creed",
+    "Warband": "Maggotkin of Nurgle: Rotmire Creed",
     "Type": "Lesser Artefact",
     "Name": "Return Empty-handed",
     "Cost": "11-16",
@@ -7884,7 +7884,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Rotmire Creed",
+    "Warband": "Maggotkin of Nurgle: Rotmire Creed",
     "Type": "Lesser Artefact",
     "Name": "Meagre Pickings",
     "Cost": "21-26",
@@ -7896,7 +7896,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Rotmire Creed",
+    "Warband": "Maggotkin of Nurgle: Rotmire Creed",
     "Type": "Lesser Artefact",
     "Name": "Rotten Familiar",
     "Cost": "31-33",
@@ -7908,7 +7908,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Rotmire Creed",
+    "Warband": "Maggotkin of Nurgle: Rotmire Creed",
     "Type": "Lesser Artefact",
     "Name": "Glimmering",
     "Cost": "34-36",
@@ -7920,7 +7920,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Rotmire Creed",
+    "Warband": "Maggotkin of Nurgle: Rotmire Creed",
     "Type": "Lesser Artefact",
     "Name": "Death's Head",
     "Cost": "41-43",
@@ -7932,7 +7932,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Rotmire Creed",
+    "Warband": "Maggotkin of Nurgle: Rotmire Creed",
     "Type": "Lesser Artefact",
     "Name": "Skull Of Flies",
     "Cost": "44-46",
@@ -7944,7 +7944,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Rotmire Creed",
+    "Warband": "Maggotkin of Nurgle: Rotmire Creed",
     "Type": "Lesser Artefact",
     "Name": "Tears Of The Leech",
     "Cost": "51-53",
@@ -7956,7 +7956,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Rotmire Creed",
+    "Warband": "Maggotkin of Nurgle: Rotmire Creed",
     "Type": "Lesser Artefact",
     "Name": "Rackwood Seeds",
     "Cost": "54-56",
@@ -7968,7 +7968,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Rotmire Creed",
+    "Warband": "Maggotkin of Nurgle: Rotmire Creed",
     "Type": "Lesser Artefact",
     "Name": "Blight-Tick Slime",
     "Cost": "61-62",
@@ -7980,7 +7980,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Rotmire Creed",
+    "Warband": "Maggotkin of Nurgle: Rotmire Creed",
     "Type": "Lesser Artefact",
     "Name": "Gripe Gourd",
     "Cost": "63-64",
@@ -7992,7 +7992,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Rotmire Creed",
+    "Warband": "Maggotkin of Nurgle: Rotmire Creed",
     "Type": "Lesser Artefact",
     "Name": "Gift From Lord Leech",
     "Cost": "65-66",
@@ -8004,7 +8004,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Claws Of Karanak",
+    "Warband": "Blades of Khorne: Claws of Karanak",
     "Type": "Greater Artefact",
     "Name": "Boots of Inevitable Vengeance",
     "Cost": "",
@@ -8016,7 +8016,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Claws Of Karanak",
+    "Warband": "Blades of Khorne: Claws of Karanak",
     "Type": "Greater Artefact",
     "Name": "Cloak of Scorn",
     "Cost": "",
@@ -8028,7 +8028,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Claws Of Karanak",
+    "Warband": "Blades of Khorne: Claws of Karanak",
     "Type": "Greater Artefact",
     "Name": "Hatred's Bite",
     "Cost": "",
@@ -8040,7 +8040,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Claws Of Karanak",
+    "Warband": "Blades of Khorne: Claws of Karanak",
     "Type": "Greater Artefact",
     "Name": "Spear of the Red Moons",
     "Cost": "",
@@ -8052,7 +8052,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Claws Of Karanak",
+    "Warband": "Blades of Khorne: Claws of Karanak",
     "Type": "Greater Artefact",
     "Name": "The Incisors",
     "Cost": "",
@@ -8064,7 +8064,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Claws Of Karanak",
+    "Warband": "Blades of Khorne: Claws of Karanak",
     "Type": "Greater Artefact",
     "Name": "Wrath's Awakener",
     "Cost": "",
@@ -8076,7 +8076,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Claws Of Karanak",
+    "Warband": "Blades of Khorne: Claws of Karanak",
     "Type": "Heroic Trait",
     "Name": "Alpha Predator",
     "Cost": "",
@@ -8088,7 +8088,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Claws Of Karanak",
+    "Warband": "Blades of Khorne: Claws of Karanak",
     "Type": "Heroic Trait",
     "Name": "Bone-shattering Pounce",
     "Cost": "",
@@ -8100,7 +8100,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Claws Of Karanak",
+    "Warband": "Blades of Khorne: Claws of Karanak",
     "Type": "Heroic Trait",
     "Name": "Crimson Whirlwind",
     "Cost": "",
@@ -8112,7 +8112,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Claws Of Karanak",
+    "Warband": "Blades of Khorne: Claws of Karanak",
     "Type": "Heroic Trait",
     "Name": "Harrowing Roar",
     "Cost": "",
@@ -8124,7 +8124,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Claws Of Karanak",
+    "Warband": "Blades of Khorne: Claws of Karanak",
     "Type": "Heroic Trait",
     "Name": "Leashed to the Master",
     "Cost": "",
@@ -8136,7 +8136,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Claws Of Karanak",
+    "Warband": "Blades of Khorne: Claws of Karanak",
     "Type": "Heroic Trait",
     "Name": "Scaled Flesh",
     "Cost": "",
@@ -8148,7 +8148,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Claws Of Karanak",
+    "Warband": "Blades of Khorne: Claws of Karanak",
     "Type": "Lesser Artefact",
     "Name": "Return Empty-Handed",
     "Cost": "11-16",
@@ -8160,7 +8160,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Claws Of Karanak",
+    "Warband": "Blades of Khorne: Claws of Karanak",
     "Type": "Lesser Artefact",
     "Name": "Meagre Pickings",
     "Cost": "21-26",
@@ -8172,7 +8172,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Claws Of Karanak",
+    "Warband": "Blades of Khorne: Claws of Karanak",
     "Type": "Lesser Artefact",
     "Name": "Skulls Of The Quarry",
     "Cost": "31-33",
@@ -8184,7 +8184,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Claws Of Karanak",
+    "Warband": "Blades of Khorne: Claws of Karanak",
     "Type": "Lesser Artefact",
     "Name": "Gnarl-ichor",
     "Cost": "34-36",
@@ -8196,7 +8196,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Claws Of Karanak",
+    "Warband": "Blades of Khorne: Claws of Karanak",
     "Type": "Lesser Artefact",
     "Name": "Skull Bolas",
     "Cost": "41-43",
@@ -8208,7 +8208,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Claws Of Karanak",
+    "Warband": "Blades of Khorne: Claws of Karanak",
     "Type": "Lesser Artefact",
     "Name": "Stranglevine Lash",
     "Cost": "44-46",
@@ -8220,7 +8220,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Claws Of Karanak",
+    "Warband": "Blades of Khorne: Claws of Karanak",
     "Type": "Lesser Artefact",
     "Name": "Clawed Vambrace",
     "Cost": "51-53",
@@ -8232,7 +8232,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Claws Of Karanak",
+    "Warband": "Blades of Khorne: Claws of Karanak",
     "Type": "Lesser Artefact",
     "Name": "Greater Turandon Fang",
     "Cost": "54-56",
@@ -8244,7 +8244,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Claws Of Karanak",
+    "Warband": "Blades of Khorne: Claws of Karanak",
     "Type": "Lesser Artefact",
     "Name": "Fangtooth Cord",
     "Cost": "61-62",
@@ -8256,7 +8256,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Claws Of Karanak",
+    "Warband": "Blades of Khorne: Claws of Karanak",
     "Type": "Lesser Artefact",
     "Name": "Goremoon Circlet",
     "Cost": "63-64",
@@ -8268,7 +8268,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Claws Of Karanak",
+    "Warband": "Blades of Khorne: Claws of Karanak",
     "Type": "Lesser Artefact",
     "Name": "Favour of the Hound",
     "Cost": "65-66",
@@ -8280,7 +8280,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Jade Obelisk",
+    "Warband": "Disciples of Tzeentch: Jade Obelisk",
     "Type": "Greater Artefact",
     "Name": "Jade Plate",
     "Cost": "",
@@ -8292,7 +8292,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Jade Obelisk",
+    "Warband": "Disciples of Tzeentch: Jade Obelisk",
     "Type": "Greater Artefact",
     "Name": "Phial of Petrification",
     "Cost": "",
@@ -8304,7 +8304,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Jade Obelisk",
+    "Warband": "Disciples of Tzeentch: Jade Obelisk",
     "Type": "Greater Artefact",
     "Name": "Ward of the Jade Raptor",
     "Cost": "",
@@ -8316,7 +8316,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Jade Obelisk",
+    "Warband": "Disciples of Tzeentch: Jade Obelisk",
     "Type": "Greater Artefact",
     "Name": "The Burrowing Mask",
     "Cost": "",
@@ -8328,7 +8328,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Jade Obelisk",
+    "Warband": "Disciples of Tzeentch: Jade Obelisk",
     "Type": "Greater Artefact",
     "Name": "Jade Totem",
     "Cost": "",
@@ -8340,7 +8340,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Jade Obelisk",
+    "Warband": "Disciples of Tzeentch: Jade Obelisk",
     "Type": "Greater Artefact",
     "Name": "Nephric Shard",
     "Cost": "",
@@ -8352,7 +8352,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Jade Obelisk",
+    "Warband": "Disciples of Tzeentch: Jade Obelisk",
     "Type": "Heroic Trait",
     "Name": "Craftsman's Eye",
     "Cost": "",
@@ -8364,7 +8364,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Jade Obelisk",
+    "Warband": "Disciples of Tzeentch: Jade Obelisk",
     "Type": "Heroic Trait",
     "Name": "Jade Zealot",
     "Cost": "",
@@ -8376,7 +8376,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Jade Obelisk",
+    "Warband": "Disciples of Tzeentch: Jade Obelisk",
     "Type": "Heroic Trait",
     "Name": "Jade Sunderer",
     "Cost": "",
@@ -8388,7 +8388,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Jade Obelisk",
+    "Warband": "Disciples of Tzeentch: Jade Obelisk",
     "Type": "Heroic Trait",
     "Name": "Totemic Invigoration",
     "Cost": "",
@@ -8400,7 +8400,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Jade Obelisk",
+    "Warband": "Disciples of Tzeentch: Jade Obelisk",
     "Type": "Heroic Trait",
     "Name": "Determined Iconoclast",
     "Cost": "",
@@ -8412,7 +8412,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Jade Obelisk",
+    "Warband": "Disciples of Tzeentch: Jade Obelisk",
     "Type": "Heroic Trait",
     "Name": "Jade Monolith",
     "Cost": "",
@@ -8424,7 +8424,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Jade Obelisk",
+    "Warband": "Disciples of Tzeentch: Jade Obelisk",
     "Type": "Lesser Artefact",
     "Name": "Return Empty-Handed",
     "Cost": "11-16",
@@ -8436,7 +8436,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Jade Obelisk",
+    "Warband": "Disciples of Tzeentch: Jade Obelisk",
     "Type": "Lesser Artefact",
     "Name": "Meagre Pickings",
     "Cost": "21-26",
@@ -8448,7 +8448,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Jade Obelisk",
+    "Warband": "Disciples of Tzeentch: Jade Obelisk",
     "Type": "Lesser Artefact",
     "Name": "Defiled Sigil",
     "Cost": "31-33",
@@ -8460,7 +8460,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Jade Obelisk",
+    "Warband": "Disciples of Tzeentch: Jade Obelisk",
     "Type": "Lesser Artefact",
     "Name": "Jade Oil",
     "Cost": "34-36",
@@ -8472,7 +8472,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Jade Obelisk",
+    "Warband": "Disciples of Tzeentch: Jade Obelisk",
     "Type": "Lesser Artefact",
     "Name": "Mark Of The Idolarc",
     "Cost": "41-43",
@@ -8484,7 +8484,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Jade Obelisk",
+    "Warband": "Disciples of Tzeentch: Jade Obelisk",
     "Type": "Lesser Artefact",
     "Name": "Jade Dagger",
     "Cost": "44-46",
@@ -8496,7 +8496,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Jade Obelisk",
+    "Warband": "Disciples of Tzeentch: Jade Obelisk",
     "Type": "Lesser Artefact",
     "Name": "Unblemished Jade Mask",
     "Cost": "51-53",
@@ -8508,7 +8508,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Jade Obelisk",
+    "Warband": "Disciples of Tzeentch: Jade Obelisk",
     "Type": "Lesser Artefact",
     "Name": "Cache of Shattered Icons",
     "Cost": "54-56",
@@ -8520,7 +8520,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Jade Obelisk",
+    "Warband": "Disciples of Tzeentch: Jade Obelisk",
     "Type": "Lesser Artefact",
     "Name": "Jadeweave Armour",
     "Cost": "61-62",
@@ -8532,7 +8532,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Jade Obelisk",
+    "Warband": "Disciples of Tzeentch: Jade Obelisk",
     "Type": "Lesser Artefact",
     "Name": "Captured Hero",
     "Cost": "63-64",
@@ -8544,7 +8544,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Jade Obelisk",
+    "Warband": "Disciples of Tzeentch: Jade Obelisk",
     "Type": "Lesser Artefact",
     "Name": "Lucky Find",
     "Cost": "65-66",
@@ -8556,7 +8556,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Corvus Cabal",
+    "Warband": "Slaves to Darkness: Corvus Cabal",
     "Type": "Heroic Trait",
     "Name": "False Flight",
     "Cost": "",
@@ -8568,7 +8568,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Corvus Cabal",
+    "Warband": "Slaves to Darkness: Corvus Cabal",
     "Type": "Heroic Trait",
     "Name": "Inhuman Hunger",
     "Cost": "",
@@ -8580,7 +8580,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Corvus Cabal",
+    "Warband": "Slaves to Darkness: Corvus Cabal",
     "Type": "Heroic Trait",
     "Name": "Macabre Insight",
     "Cost": "",
@@ -8592,7 +8592,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Corvus Cabal",
+    "Warband": "Slaves to Darkness: Corvus Cabal",
     "Type": "Heroic Trait",
     "Name": "Plucking Talons",
     "Cost": "",
@@ -8604,7 +8604,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Corvus Cabal",
+    "Warband": "Slaves to Darkness: Corvus Cabal",
     "Type": "Heroic Trait",
     "Name": "Savage Finisher",
     "Cost": "",
@@ -8616,7 +8616,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Corvus Cabal",
+    "Warband": "Slaves to Darkness: Corvus Cabal",
     "Type": "Heroic Trait",
     "Name": "Trophy Gatherer",
     "Cost": "",
@@ -8628,7 +8628,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Horns Of Hashut",
+    "Warband": "Slaves to Darkness: The Horns of Hashut",
     "Type": "Heroic Trait",
     "Name": "Contempt for Weakness",
     "Cost": "",
@@ -8640,7 +8640,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Horns Of Hashut",
+    "Warband": "Slaves to Darkness: The Horns of Hashut",
     "Type": "Heroic Trait",
     "Name": "Booming Voice",
     "Cost": "",
@@ -8652,7 +8652,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Horns Of Hashut",
+    "Warband": "Slaves to Darkness: The Horns of Hashut",
     "Type": "Heroic Trait",
     "Name": "Skilled Weaponsmith",
     "Cost": "",
@@ -8664,7 +8664,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Horns Of Hashut",
+    "Warband": "Slaves to Darkness: The Horns of Hashut",
     "Type": "Heroic Trait",
     "Name": "Powerful Brute",
     "Cost": "",
@@ -8676,7 +8676,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Horns Of Hashut",
+    "Warband": "Slaves to Darkness: The Horns of Hashut",
     "Type": "Heroic Trait",
     "Name": "Raging Bull",
     "Cost": "",
@@ -8688,7 +8688,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Horns Of Hashut",
+    "Warband": "Slaves to Darkness: The Horns of Hashut",
     "Type": "Heroic Trait",
     "Name": "Hellfire Breath",
     "Cost": "",
@@ -8700,7 +8700,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Horns Of Hashut",
+    "Warband": "Slaves to Darkness: The Horns of Hashut",
     "Type": "Lesser Artefact",
     "Name": "Return Empty-handed",
     "Cost": "11-16",
@@ -8712,7 +8712,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Horns Of Hashut",
+    "Warband": "Slaves to Darkness: The Horns of Hashut",
     "Type": "Lesser Artefact",
     "Name": "Meagre Pickings",
     "Cost": "21-26",
@@ -8724,7 +8724,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Horns Of Hashut",
+    "Warband": "Slaves to Darkness: The Horns of Hashut",
     "Type": "Lesser Artefact",
     "Name": "Nugget Of Blackrock",
     "Cost": "31-33",
@@ -8736,7 +8736,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Horns Of Hashut",
+    "Warband": "Slaves to Darkness: The Horns of Hashut",
     "Type": "Lesser Artefact",
     "Name": "Bullgor-Horn Snuff",
     "Cost": "34-36",
@@ -8748,7 +8748,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Horns Of Hashut",
+    "Warband": "Slaves to Darkness: The Horns of Hashut",
     "Type": "Lesser Artefact",
     "Name": "Inferno Scroll",
     "Cost": "41-43",
@@ -8760,7 +8760,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Horns Of Hashut",
+    "Warband": "Slaves to Darkness: The Horns of Hashut",
     "Type": "Lesser Artefact",
     "Name": "Extra Ash Bomb",
     "Cost": "44-46",
@@ -8772,7 +8772,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Horns Of Hashut",
+    "Warband": "Slaves to Darkness: The Horns of Hashut",
     "Type": "Lesser Artefact",
     "Name": "Blackshard Ring",
     "Cost": "51-53",
@@ -8784,7 +8784,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Horns Of Hashut",
+    "Warband": "Slaves to Darkness: The Horns of Hashut",
     "Type": "Lesser Artefact",
     "Name": "Pig-Iron Spikes",
     "Cost": "54-56",
@@ -8796,7 +8796,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Horns Of Hashut",
+    "Warband": "Slaves to Darkness: The Horns of Hashut",
     "Type": "Lesser Artefact",
     "Name": "Daemonfire Bomb",
     "Cost": "61-62",
@@ -8808,7 +8808,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Horns Of Hashut",
+    "Warband": "Slaves to Darkness: The Horns of Hashut",
     "Type": "Lesser Artefact",
     "Name": "Bloodrock Touchstone",
     "Cost": "63-64",
@@ -8820,7 +8820,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Horns Of Hashut",
+    "Warband": "Slaves to Darkness: The Horns of Hashut",
     "Type": "Lesser Artefact",
     "Name": "Overseer Of Hashut",
     "Cost": "65-66",
@@ -8832,7 +8832,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Chaos Legionnaires",
+    "Warband": "Slaves to Darkness: Chaos Legionnaires",
     "Type": "Heroic Trait",
     "Name": "Shadeform",
     "Cost": "",
@@ -8844,7 +8844,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Chaos Legionnaires",
+    "Warband": "Slaves to Darkness: Chaos Legionnaires",
     "Type": "Heroic Trait",
     "Name": "Vassal of Mordikar",
     "Cost": "",
@@ -8856,7 +8856,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Chaos Legionnaires",
+    "Warband": "Slaves to Darkness: Chaos Legionnaires",
     "Type": "Heroic Trait",
     "Name": "Merciless Opportunist",
     "Cost": "",
@@ -8868,7 +8868,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Chaos Legionnaires",
+    "Warband": "Slaves to Darkness: Chaos Legionnaires",
     "Type": "Heroic Trait",
     "Name": "Cautious and Conniving",
     "Cost": "",
@@ -8880,7 +8880,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Chaos Legionnaires",
+    "Warband": "Slaves to Darkness: Chaos Legionnaires",
     "Type": "Heroic Trait",
     "Name": "Legion Enforcer",
     "Cost": "",
@@ -8892,7 +8892,7 @@
   },
   {
     "Grand Alliance": "Chaos",
-    "Warband": "Chaos Legionnaires",
+    "Warband": "Slaves to Darkness: Chaos Legionnaires",
     "Type": "Heroic Trait",
     "Name": "Branded by the Shadowlord:",
     "Cost": "",
