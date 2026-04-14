@@ -1,5 +1,5 @@
 <script>
-  import { onMount } from 'svelte'
+  import { onMount, onDestroy } from 'svelte'
   import FilterBar from './lib/FilterBar.svelte'
   import DataTable from './lib/DataTable.svelte'
   import ComparePanel from './lib/ComparePanel.svelte'
@@ -46,9 +46,14 @@
     return gaps
   }
 
+  function handleKey(e) {
+    if (e.key === 'Escape' && filters.similarCluster) resetFilters()
+  }
+
   onMount(async () => {
     // Sync theme state from what the inline script already set
     dark = document.documentElement.getAttribute('data-theme') !== 'light'
+    window.addEventListener('keydown', handleKey)
 
     try {
       const res = await fetch(import.meta.env.BASE_URL + 'abilities_reactions.json')
@@ -60,6 +65,8 @@
       loading = false
     }
   })
+
+  onDestroy(() => window.removeEventListener('keydown', handleKey))
 
   function toggleTheme() {
     dark = !dark
@@ -80,6 +87,7 @@
         if (
           !r.Name?.toLowerCase().includes(q) &&
           !r.Description?.toLowerCase().includes(q) &&
+          !r.FlavorText?.toLowerCase().includes(q) &&
           !r.Mechanic?.toLowerCase().includes(q) &&
           !r['Similar To']?.toLowerCase().includes(q)
         ) return false
@@ -131,7 +139,7 @@
       <FilterBar {allRows} bind:filters {clusterLabel} onReset={resetFilters} />
       <main class="main-content">
         {#if pinnedRows.length > 0}
-          <ComparePanel rows={pinnedRows} onRemove={togglePin} />
+          <ComparePanel rows={pinnedRows} onRemove={togglePin} onClearAll={() => pinnedRows = []} />
         {/if}
         <DataTable rows={filteredRows} onShowSimilar={showSimilar} {pinnedKeys} onTogglePin={togglePin} {gapKeys} />
       </main>
