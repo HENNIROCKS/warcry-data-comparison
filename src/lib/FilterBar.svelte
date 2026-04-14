@@ -1,4 +1,6 @@
 <script>
+  import { onMount } from 'svelte'
+
   export let allRows = []
   export let filters = {}
   export let clusterLabel = ''
@@ -31,9 +33,50 @@
     sel.has(cost) ? sel.delete(cost) : sel.add(cost)
     filters = { ...filters, costs: [...sel] }
   }
+
+  $: activeFilterCount = [
+    filters.search,
+    filters['Grand Alliance'],
+    filters.Warband,
+    filters.Mechanic,
+    filters.hasSimilar || undefined,
+    filters.gapsOnly || undefined,
+    filters.similarCluster || undefined,
+    ...((filters.costs || []).length ? [true] : []),
+    ...((filters.types || []).length ? [true] : []),
+  ].filter(Boolean).length
+
+  $: hasFilters = activeFilterCount > 0
+
+  // "How to use" open on first visit
+  let helpOpen = false
+  let helpMounted = false
+
+  onMount(() => {
+    helpOpen = !localStorage.getItem('warcry-help-seen')
+    helpMounted = true
+  })
+
+  $: if (helpMounted && !helpOpen) {
+    localStorage.setItem('warcry-help-seen', '1')
+  }
 </script>
 
 <aside class="filter-bar">
+  <details class="help" bind:open={helpOpen}>
+    <summary>How to use</summary>
+    <div class="help-body">
+      <p><strong>≈</strong> on a row means similar abilities in other warbands are documented. Expand the row to see them, or click <em>Show all similar</em> to filter to that cluster.</p>
+      <p><strong>?</strong> means this entry shares mechanic and cost with others but has no documented similarities yet — a potential duplicate to investigate.</p>
+      <p>Use <strong>⊕</strong> to pin up to two rows for side-by-side description comparison.</p>
+    </div>
+  </details>
+
+  <button class="reset-btn" on:click={onReset} disabled={!hasFilters}>
+    Reset filters
+    {#if activeFilterCount > 0}<span class="filter-badge">{activeFilterCount}</span>{/if}
+  </button>
+
   <div class="filter-group">
     <label class="filter-label">Search</label>
     <input
@@ -144,16 +187,6 @@
     </div>
   {/if}
 
-  <details class="help">
-    <summary>How to use</summary>
-    <div class="help-body">
-      <p><strong>≈</strong> on a row means similar abilities in other warbands are documented. Expand the row to see them, or click <em>Show all similar</em> to filter to that cluster.</p>
-      <p><strong>?</strong> means this entry shares mechanic and cost with others but has no documented similarities yet — a potential duplicate to investigate.</p>
-      <p>Use <strong>⊕</strong> to pin up to two rows for side-by-side description comparison.</p>
-    </div>
-  </details>
-
-  <button class="reset-btn" on:click={onReset}>Reset filters</button>
 </aside>
 
 <style>
@@ -258,7 +291,6 @@
   }
 
   .help {
-    margin-top: auto;
     border: 1px solid var(--border);
     border-radius: 6px;
     padding: 0 0.6rem;
@@ -304,6 +336,10 @@
   }
 
   .reset-btn {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
     padding: 0.5rem 0.6rem;
     background: transparent;
     border: 1px solid var(--border);
@@ -314,8 +350,28 @@
     transition: border-color 0.15s, color 0.15s;
   }
 
-  .reset-btn:hover {
+  .reset-btn:not(:disabled):hover {
     border-color: var(--accent);
     color: var(--text);
+  }
+
+  .reset-btn:disabled {
+    opacity: 0.35;
+    cursor: default;
+  }
+
+  .filter-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--accent);
+    color: #fff;
+    font-size: 0.7rem;
+    font-weight: 700;
+    min-width: 1.25em;
+    height: 1.25em;
+    border-radius: 99px;
+    padding: 0 0.3em;
+    line-height: 1;
   }
 </style>
