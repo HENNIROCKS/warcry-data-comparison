@@ -1,4 +1,6 @@
 <script>
+  import { onMount, onDestroy } from 'svelte'
+
   export let rows = []
   export let onShowSimilar = null
   export let pinnedKeys = new Set()
@@ -8,6 +10,13 @@
   let expandedKey = null
   let sortKey = 'Name'
   let sortDir = 1   // 1 = asc, -1 = desc
+
+  function handleKey(e) {
+    if (e.key === 'Escape' && expandedKey) expandedKey = null
+  }
+
+  onMount(() => window.addEventListener('keydown', handleKey))
+  onDestroy(() => window.removeEventListener('keydown', handleKey))
 
   const COLS = [
     { key: 'Type',            label: 'Type',      width: '110px' },
@@ -77,10 +86,99 @@
   function toggle(key) {
     expandedKey = expandedKey === key ? null : key
   }
+
+  // --- Card JSON export ---
+
+  const CARD_LABEL_MAP = {
+    'Ability':          'ability',
+    'Reaction':         'reaction',
+    'Battle Trait':     'battle-trait',
+    'Heroic Trait':     'heroic-trait',
+    'Divine Blessing':  'divine-blessing',
+    'Lesser Artefact':  'lesser-artefact',
+    'Greater Artefact': 'greater-artefact',
+  }
+
+  const ACTIVATION_MAP = {
+    '[Double]': 'double',
+    '[Triple]': 'triple',
+    '[Quad]':   'quad',
+  }
+
+  const GRAND_ALLIANCE_MAP = {
+    'Order':       'order',
+    'Chaos':       'chaos',
+    'Death':       'death',
+    'Destruction': 'destruction',
+  }
+
+  function slugify(str) {
+    return str.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
+  }
+
+  function rowToCard(row) {
+    const runemarks = row.Runemarks
+      ? row.Runemarks.split(',').map(r => r.trim()).filter(Boolean).slice(0, 2)
+          .map(r => ({ id: r, label: r }))
+      : []
+    const activationType = ACTIVATION_MAP[row.Cost] || null
+    return {
+      name:              row.Name || '',
+      cardLabel:         CARD_LABEL_MAP[row.Type] || slugify(row.Type || ''),
+      activationType,
+      grandAlliance:     GRAND_ALLIANCE_MAP[row['Grand Alliance']] || '',
+      faction:           row.Warband && row.Warband !== 'Universal' ? slugify(row.Warband) : '',
+      bladeborn:         '',
+      fighterRunemarks:  runemarks,
+      showRunemarks:     runemarks.length > 0,
+      freeHierarchy:     false,
+      showActivation:    activationType !== null,
+      showFlavorText:    !!row.FlavorText,
+      showPrerequisite:  false,
+      showPointsTable:   false,
+      flavorText:        row.FlavorText || '',
+      prerequisiteText:  '',
+      bodyText:          row.Description || '',
+      showCaption:       false,
+      imageCaption:      '',
+      smallBodyText:     false,
+      layoutVariant:     'standard',
+      regularPointsValue: '',
+      elitePointsValue:  '',
+    }
+  }
+
+  function downloadJson(data, filename) {
+    const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' })
+    const url = URL.createObjectURL(blob)
+    const a = document.createElement('a')
+    a.href = url
+    a.download = filename
+    document.body.appendChild(a)
+    a.click()
+    document.body.removeChild(a)
+    URL.revokeObjectURL(url)
+  }
+
+  function exportRow(row) {
+    const filename = slugify(row.Name || 'card') + '.json'
+    downloadJson(rowToCard(row), filename)
+  }
+
+  function exportAll() {
+    downloadJson(rows.map(rowToCard), 'warcry-cards.json')
+  }
 </script>
 
 <div class="table-wrap">
-  <div class="result-count">{rows.length} result{rows.length !== 1 ? 's' : ''}</div>
+  <div class="result-count">
+    <span>{rows.length} result{rows.length !== 1 ? 's' : ''}</span>
+    {#if rows.length > 0}
+      <button class="export-all-btn" on:click={exportAll} title="Export all filtered rows as card creator JSON">
+        Export {rows.length} as card JSON
+      </button>
+    {/if}
+  </div>
 
   <div class="table-scroll">
     <table>
@@ -103,7 +201,7 @@
         {#each displayItems as item (item.kind === 'header' ? 'h:' + item.mechanic : rowKey(item.row))}
           {#if item.kind === 'header'}
             <tr class="mechanic-group-header">
-              <td colspan={COLS.length}>
+              <td colspan={COLS.length + (onTogglePin ? 1 : 0)}>
                 <span class="group-mechanic">{item.mechanic}</span>
                 <span class="group-count">{item.count}</span>
               </td>
@@ -146,9 +244,15 @@
             </tr>
             {#if expandedKey === rk}
               <tr class="detail-row">
-                <td colspan={COLS.length}>
+                <td colspan={COLS.length + (onTogglePin ? 1 : 0)}>
                   <div class="detail-content">
-                    <div class="detail-desc">
+                    {#if row.FlavorText}
+                      <div class="detail-flavor">
+                        <strong>Flavor text</strong>
+                        <p>{row.FlavorText}</p>
+                      </div>
+                    {/if}
+                    <div class="detail-desc" class:full-width={!row['Similar To']}>
                       <strong>Description</strong>
                       <p>{row.Description}</p>
                     </div>
@@ -173,6 +277,13 @@
                         <strong>Runemarks</strong> {row.Runemarks}
                       </div>
                     {/if}
+                    <div class="detail-export">
+                      <button
+                        class="export-card-btn"
+                        on:click|stopPropagation={() => exportRow(row)}
+                        title="Download as card creator JSON"
+                      >Export card JSON ↓</button>
+                    </div>
                   </div>
                 </td>
               </tr>
@@ -181,7 +292,7 @@
         {/each}
 
         {#if sorted.length === 0}
-          <tr><td colspan={COLS.length} class="empty">No results match your filters.</td></tr>
+          <tr><td colspan={COLS.length + (onTogglePin ? 1 : 0)} class="empty">No results match your filters.</td></tr>
         {/if}
       </tbody>
     </table>
@@ -197,11 +308,31 @@
   }
 
   .result-count {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
     padding: 0.5rem 1rem;
     font-size: 0.875rem;
     color: var(--text-muted);
     border-bottom: 1px solid var(--border);
     flex-shrink: 0;
+  }
+
+  .export-all-btn {
+    margin-left: auto;
+    padding: 0.2rem 0.6rem;
+    background: transparent;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    color: var(--text-muted);
+    font-size: 0.8rem;
+    cursor: pointer;
+    transition: border-color 0.15s, color 0.15s;
+  }
+
+  .export-all-btn:hover {
+    border-color: var(--accent);
+    color: var(--text);
   }
 
   .table-scroll {
@@ -336,6 +467,10 @@
     font-size: 0.9rem;
   }
 
+  .detail-desc.full-width {
+    grid-column: 1 / -1;
+  }
+
   .detail-desc p {
     margin: 0.4rem 0 0;
     line-height: 1.5;
@@ -409,10 +544,44 @@
     cursor: default;
   }
 
+  .detail-flavor {
+    grid-column: 1 / -1;
+  }
+
+  .detail-flavor p {
+    margin: 0.4rem 0 0;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    color: var(--text-muted);
+    font-style: italic;
+  }
+
   .detail-runes {
     grid-column: 1 / -1;
     color: var(--text-muted);
     font-size: 0.875rem;
+  }
+
+  .detail-export {
+    grid-column: 1 / -1;
+    display: flex;
+    justify-content: flex-end;
+  }
+
+  .export-card-btn {
+    padding: 0.3rem 0.65rem;
+    background: transparent;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    color: var(--text-muted);
+    font-size: 0.82rem;
+    cursor: pointer;
+    transition: border-color 0.15s, color 0.15s;
+  }
+
+  .export-card-btn:hover {
+    border-color: var(--accent);
+    color: var(--text);
   }
 
   .detail-content strong {
