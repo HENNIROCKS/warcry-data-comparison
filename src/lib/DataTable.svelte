@@ -105,11 +105,19 @@
     '[Quad]':   'quad',
   }
 
+  // Only these IDs are valid fighter runemark keys in Warcry Card Creator
+  const VALID_FIGHTER_RUNEMARKS = new Set([
+    'Agile', 'Ally', 'Beast', 'Berserker', 'Bladeborn', 'Brute', 'Bulwark',
+    'Champion', 'Destroyer', 'Elite', 'Ferocious', 'Fly', 'Frenzied', 'Hero',
+    'Icon Bearer', 'Minion', 'Monster', 'Mount', 'Mystic', 'Priest', 'Scout',
+    'Sentience', 'Terrifying', 'Thrall', 'Trapper', 'Warrior',
+  ])
+
   const GRAND_ALLIANCE_MAP = {
-    'Order':       'order',
-    'Chaos':       'chaos',
-    'Death':       'death',
-    'Destruction': 'destruction',
+    'Order':       'sentinels-of-order',
+    'Chaos':       'agents-of-chaos',
+    'Death':       'bringers-of-death',
+    'Destruction': 'harbingers-of-destruction',
   }
 
   function slugify(str) {
@@ -118,7 +126,7 @@
 
   function rowToCard(row) {
     const runemarks = row.Runemarks
-      ? row.Runemarks.split(',').map(r => r.trim()).filter(Boolean).slice(0, 2)
+      ? row.Runemarks.split(',').map(r => r.trim()).filter(r => VALID_FIGHTER_RUNEMARKS.has(r)).slice(0, 2)
           .map(r => ({ id: r, label: r }))
       : []
     const activationType = ACTIVATION_MAP[row.Cost] || null
@@ -130,7 +138,7 @@
       faction:           row.Warband && row.Warband !== 'Universal' ? slugify(row.Warband) : '',
       bladeborn:         '',
       fighterRunemarks:  runemarks,
-      showRunemarks:     runemarks.length > 0,
+      showRunemarks:     true,
       freeHierarchy:     false,
       showActivation:    activationType !== null,
       showFlavorText:    !!row.FlavorText,
