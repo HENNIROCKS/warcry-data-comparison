@@ -1,6 +1,7 @@
 <script>
   export let rows = []
   export let onRemove
+  export let onClearAll
 </script>
 
 <div class="compare-panel">
@@ -8,6 +9,9 @@
     <span class="compare-label">Comparing</span>
     {#if rows.length < 2}
       <span class="compare-hint">Select one more row to compare</span>
+    {/if}
+    {#if rows.length > 1}
+      <button class="clear-all-btn" on:click={onClearAll}>Clear all</button>
     {/if}
   </div>
   <div class="compare-cards">
@@ -65,6 +69,23 @@
     font-size: 0.82rem;
     color: var(--text-muted);
     font-style: italic;
+  }
+
+  .clear-all-btn {
+    margin-left: auto;
+    background: transparent;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    color: var(--text-muted);
+    font-size: 0.75rem;
+    padding: 0.2rem 0.55rem;
+    cursor: pointer;
+    transition: border-color 0.15s, color 0.15s;
+  }
+
+  .clear-all-btn:hover {
+    border-color: var(--accent);
+    color: var(--text);
   }
 
   .compare-cards {
